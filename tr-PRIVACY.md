@@ -57,3 +57,9 @@ Bunların hiçbirine güvenerek kabul etmek zorunda değilsiniz:
   doğrulayın.
 - Paket içindeki ikililer, sağlama toplamlarıyla birlikte
   [Paket içindeki ikililer](tr-BINARIES) belgesinde belgelenmiştir.
+
+<!-- doc-footer -->
+
+---
+
+> _Bu belgeler Claude (Anthropic) ile oluşturulmuş olup VD171 tarafından yürütülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır; bkz. [CONTRIBUTING.md](tr-CONTRIBUTING)._
