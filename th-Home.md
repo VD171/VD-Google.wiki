@@ -1,0 +1,22 @@
+**Languages:** [English](Home) | [العربية](ar-Home) | [Čeština](cs-Home) | [Deutsch](de-Home) | [Español](es-Home) | [فارسی](fa-Home) | [Français](fr-Home) | [हिन्दी](hi-Home) | [Bahasa Indonesia](in-Home) | [Italiano](it-Home) | [日本語](ja-Home) | [한국어](ko-Home) | [Nederlands](nl-Home) | [Polski](pl-Home) | [Português](pt-Home) | [Русский](ru-Home) | [Svenska](sv-Home) | ไทย | [Türkçe](tr-Home) | [Tiếng Việt](vi-Home) | [中文](zh-Home)
+
+---
+
+# VD Google
+
+  VD GOOGLE - อ่าน RCS, Google Wallet และการรับรอง Play Integrity บนเครื่อง
+
+## เอกสารประกอบ
+
+- [[คู่มือผู้ใช้ VD Google|th-USER-GUIDE]]
+- [[สถาปัตยกรรม|th-ARCHITECTURE]]
+- [[ความเป็นส่วนตัว|th-PRIVACY]]
+- [[ไบนารีที่มาพร้อมในตัว: ที่มาและการตรวจสอบ|th-BINARIES]]
+- [[โครงสร้างไฟล์|th-FILE-STRUCTURE]]
+- [[การร่วมพัฒนา|th-CONTRIBUTING]]
+- [[จรรยาบรรณ|th-CODE_OF_CONDUCT]]
+- [[นโยบายความปลอดภัย|th-SECURITY]]
+
+ทุกภาษา: [[Languages]]
+
+> วิกินี้สร้างขึ้นจากโฟลเดอร์ docs/ ในที่เก็บโค้ด

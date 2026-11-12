@@ -1,0 +1,22 @@
+**Languages:** [English](Home) | [العربية](ar-Home) | [Čeština](cs-Home) | [Deutsch](de-Home) | [Español](es-Home) | [فارسی](fa-Home) | [Français](fr-Home) | [हिन्दी](hi-Home) | [Bahasa Indonesia](in-Home) | [Italiano](it-Home) | [日本語](ja-Home) | [한국어](ko-Home) | Nederlands | [Polski](pl-Home) | [Português](pt-Home) | [Русский](ru-Home) | [Svenska](sv-Home) | [ไทย](th-Home) | [Türkçe](tr-Home) | [Tiếng Việt](vi-Home) | [中文](zh-Home)
+
+---
+
+# VD Google
+
+  VD GOOGLE - RCS, Google Wallet en Play Integrity-attestaties, gelezen op het toestel.
+
+## Documentatie
+
+- [[VD Google gebruikershandleiding|nl-USER-GUIDE]]
+- [[Architectuur|nl-ARCHITECTURE]]
+- [[Privacy|nl-PRIVACY]]
+- [[Meegeleverde binaries: herkomst en controle|nl-BINARIES]]
+- [[Bestandsstructuur|nl-FILE-STRUCTURE]]
+- [[Bijdragen|nl-CONTRIBUTING]]
+- [[Gedragscode|nl-CODE_OF_CONDUCT]]
+- [[Beveiligingsbeleid|nl-SECURITY]]
+
+Alle talen: [[Languages]]
+
+> Deze wiki wordt gegenereerd uit de map docs/ van de repository.

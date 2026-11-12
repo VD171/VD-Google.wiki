@@ -1,0 +1,22 @@
+**Languages:** [English](Home) | [العربية](ar-Home) | [Čeština](cs-Home) | [Deutsch](de-Home) | [Español](es-Home) | [فارسی](fa-Home) | [Français](fr-Home) | हिन्दी | [Bahasa Indonesia](in-Home) | [Italiano](it-Home) | [日本語](ja-Home) | [한국어](ko-Home) | [Nederlands](nl-Home) | [Polski](pl-Home) | [Português](pt-Home) | [Русский](ru-Home) | [Svenska](sv-Home) | [ไทย](th-Home) | [Türkçe](tr-Home) | [Tiếng Việt](vi-Home) | [中文](zh-Home)
+
+---
+
+# VD Google
+
+  VD GOOGLE - RCS, Google वॉलेट और Play Integrity प्रमाणन, डिवाइस पर पढ़े गए।
+
+## दस्तावेज़ीकरण
+
+- [[VD Google यूज़र गाइड|hi-USER-GUIDE]]
+- [[आर्किटेक्चर|hi-ARCHITECTURE]]
+- [[निजता|hi-PRIVACY]]
+- [[बंडल की गई बाइनरीज़: उत्पत्ति और ऑडिटिंग|hi-BINARIES]]
+- [[फ़ाइल संरचना|hi-FILE-STRUCTURE]]
+- [[योगदान|hi-CONTRIBUTING]]
+- [[आचार संहिता|hi-CODE_OF_CONDUCT]]
+- [[सुरक्षा नीति|hi-SECURITY]]
+
+सभी भाषाएँ: [[Languages]]
+
+> यह विकी रिपॉज़िटरी के docs/ फ़ोल्डर से जेनरेट होती है।

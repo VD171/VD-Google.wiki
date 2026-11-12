@@ -1,0 +1,22 @@
+**Languages:** [English](Home) | [العربية](ar-Home) | [Čeština](cs-Home) | Deutsch | [Español](es-Home) | [فارسی](fa-Home) | [Français](fr-Home) | [हिन्दी](hi-Home) | [Bahasa Indonesia](in-Home) | [Italiano](it-Home) | [日本語](ja-Home) | [한국어](ko-Home) | [Nederlands](nl-Home) | [Polski](pl-Home) | [Português](pt-Home) | [Русский](ru-Home) | [Svenska](sv-Home) | [ไทย](th-Home) | [Türkçe](tr-Home) | [Tiếng Việt](vi-Home) | [中文](zh-Home)
+
+---
+
+# VD Google
+
+  VD GOOGLE - RCS, Google Wallet und Play-Integrity-Attestierungen, auf dem Gerät gelesen.
+
+## Dokumentation
+
+- [[VD Google Bedienungsanleitung|de-USER-GUIDE]]
+- [[Architektur|de-ARCHITECTURE]]
+- [[Privatsphäre|de-PRIVACY]]
+- [[Mitgelieferte Binärdateien: Herkunft und Prüfung|de-BINARIES]]
+- [[Dateistruktur|de-FILE-STRUCTURE]]
+- [[Mitwirken|de-CONTRIBUTING]]
+- [[Verhaltenskodex|de-CODE_OF_CONDUCT]]
+- [[Sicherheitsrichtlinie|de-SECURITY]]
+
+Alle Sprachen: [[Languages]]
+
+> Dieses Wiki wird aus dem Ordner docs/ des Repositorys generiert.

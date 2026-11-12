@@ -1,0 +1,22 @@
+**Languages:** [English](Home) | [العربية](ar-Home) | [Čeština](cs-Home) | [Deutsch](de-Home) | [Español](es-Home) | [فارسی](fa-Home) | [Français](fr-Home) | [हिन्दी](hi-Home) | [Bahasa Indonesia](in-Home) | [Italiano](it-Home) | [日本語](ja-Home) | 한국어 | [Nederlands](nl-Home) | [Polski](pl-Home) | [Português](pt-Home) | [Русский](ru-Home) | [Svenska](sv-Home) | [ไทย](th-Home) | [Türkçe](tr-Home) | [Tiếng Việt](vi-Home) | [中文](zh-Home)
+
+---
+
+# VD Google
+
+  VD GOOGLE - RCS, Google 월렛, Play Integrity 증명을 기기에서 읽기.
+
+## 문서
+
+- [[VD Google 사용자 가이드|ko-USER-GUIDE]]
+- [[아키텍처|ko-ARCHITECTURE]]
+- [[프라이버시|ko-PRIVACY]]
+- [[내장 바이너리: 출처와 감사|ko-BINARIES]]
+- [[파일 구조|ko-FILE-STRUCTURE]]
+- [[기여하기|ko-CONTRIBUTING]]
+- [[행동 강령|ko-CODE_OF_CONDUCT]]
+- [[보안 정책|ko-SECURITY]]
+
+모든 언어: [[Languages]]
+
+> 이 위키는 저장소의 docs/ 폴더에서 생성됩니다.
