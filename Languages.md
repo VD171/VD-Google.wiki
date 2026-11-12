@@ -198,6 +198,17 @@
 - [[tr-SECURITY]]
 - [[tr-USER-GUIDE]]
 
+## uk
+
+- [[uk-ARCHITECTURE]]
+- [[uk-BINARIES]]
+- [[uk-CODE_OF_CONDUCT]]
+- [[uk-CONTRIBUTING]]
+- [[uk-FILE-STRUCTURE]]
+- [[uk-PRIVACY]]
+- [[uk-SECURITY]]
+- [[uk-USER-GUIDE]]
+
 ## vi
 
 - [[vi-ARCHITECTURE]]
