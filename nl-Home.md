@@ -4,7 +4,7 @@
 
 # VD Google
 
-  VD GOOGLE - RCS, Google Wallet en Play Integrity-attestaties, gelezen op het toestel.
+  VD GOOGLE: RCS, Google Wallet en Play Integrity-attestaties, gelezen op het toestel.
 
 ## Documentatie
 

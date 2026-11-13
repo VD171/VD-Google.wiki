@@ -4,7 +4,7 @@
 
 # VD Google
 
-  VD GOOGLE - RCS, Google Ví và chứng thực Play Integrity, đọc trên thiết bị.
+  VD GOOGLE: RCS, Google Ví và chứng thực Play Integrity, đọc trên thiết bị.
 
 ## Tài liệu
 

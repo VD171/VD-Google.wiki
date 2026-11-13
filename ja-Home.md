@@ -4,7 +4,7 @@
 
 # VD Google
 
-  VD GOOGLE - RCS、Google ウォレット、Play Integrity 認証を端末上で読み取る。
+  VD GOOGLE: RCS、Google ウォレット、Play Integrity 認証を端末上で読み取る。
 
 ## ドキュメント
 

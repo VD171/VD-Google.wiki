@@ -4,7 +4,7 @@
 
 # VD Google
 
-  VD GOOGLE - RCS, Google Wallet et attestations Play Integrity, lus sur l'appareil.
+  VD GOOGLE: RCS, Google Wallet et attestations Play Integrity, lus sur l'appareil.
 
 ## Documentation
 

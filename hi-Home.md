@@ -4,7 +4,7 @@
 
 # VD Google
 
-  VD GOOGLE - RCS, Google वॉलेट और Play Integrity प्रमाणन, डिवाइस पर पढ़े गए।
+  VD GOOGLE: RCS, Google वॉलेट और Play Integrity प्रमाणन, डिवाइस पर पढ़े गए।
 
 ## दस्तावेज़ीकरण
 

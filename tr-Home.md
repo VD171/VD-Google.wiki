@@ -4,7 +4,7 @@
 
 # VD Google
 
-  VD GOOGLE - RCS, Google Cüzdan ve Play Integrity tasdikleri, cihazda okunur.
+  VD GOOGLE: RCS, Google Cüzdan ve Play Integrity tasdikleri, cihazda okunur.
 
 ## Belgeler
 

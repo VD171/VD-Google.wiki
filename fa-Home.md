@@ -4,7 +4,7 @@
 
 # VD Google
 
-  VD GOOGLE - خواندن RCS، Google Wallet و گواهی‌های Play Integrity روی دستگاه.
+  VD GOOGLE: خواندن RCS، Google Wallet و گواهی‌های Play Integrity روی دستگاه.
 
 ## مستندات
 

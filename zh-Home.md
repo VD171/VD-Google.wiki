@@ -4,7 +4,7 @@
 
 # VD Google
 
-  VD GOOGLE - 在本机读取 RCS、Google 钱包与 Play Integrity 认证。
+  VD GOOGLE: 在本机读取 RCS、Google 钱包与 Play Integrity 认证。
 
 ## 文档
 

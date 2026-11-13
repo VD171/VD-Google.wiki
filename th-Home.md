@@ -4,7 +4,7 @@
 
 # VD Google
 
-  VD GOOGLE - อ่าน RCS, Google Wallet และการรับรอง Play Integrity บนเครื่อง
+  VD GOOGLE: อ่าน RCS, Google Wallet และการรับรอง Play Integrity บนเครื่อง
 
 ## เอกสารประกอบ
 

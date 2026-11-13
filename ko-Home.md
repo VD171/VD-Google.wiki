@@ -4,7 +4,7 @@
 
 # VD Google
 
-  VD GOOGLE - RCS, Google 월렛, Play Integrity 증명을 기기에서 읽기.
+  VD GOOGLE: RCS, Google 월렛, Play Integrity 증명을 기기에서 읽기.
 
 ## 문서
 
