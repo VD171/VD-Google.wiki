@@ -1,4 +1,4 @@
-> **Languages:** [English](PRIVACY) · [العربية](PRIVACY) · [Čeština](PRIVACY) · [Deutsch](PRIVACY) · [Español](PRIVACY) · [فارسی](PRIVACY) · [Français](PRIVACY) · [हिन्दी](PRIVACY) · [Bahasa Indonesia](PRIVACY) · [Italiano](PRIVACY) · [日本語](PRIVACY) · [한국어](PRIVACY) · [Nederlands](PRIVACY) · [Polski](PRIVACY) · [Português](PRIVACY) · [Русский](PRIVACY) · [Svenska](PRIVACY) · [ไทย](PRIVACY) · [Türkçe](PRIVACY) · Українська · [Tiếng Việt](PRIVACY) · [中文](PRIVACY)
+**Languages:** [English](PRIVACY) | [العربية](ar-PRIVACY) | [Čeština](cs-PRIVACY) | [Deutsch](de-PRIVACY) | [Español](es-PRIVACY) | [فارسی](fa-PRIVACY) | [Français](fr-PRIVACY) | [हिन्दी](hi-PRIVACY) | [Bahasa Indonesia](id-PRIVACY) | [Italiano](it-PRIVACY) | [日本語](ja-PRIVACY) | [한국어](ko-PRIVACY) | [Nederlands](nl-PRIVACY) | [Polski](pl-PRIVACY) | [Português](pt-PRIVACY) | [Русский](ru-PRIVACY) | [Svenska](sv-PRIVACY) | [ไทย](th-PRIVACY) | [Türkçe](tr-PRIVACY) |  | [Tiếng Việt](vi-PRIVACY) | [中文](zh-PRIVACY)
 
 ---
 
@@ -54,10 +54,10 @@ VD Google може очистити кешований результат ате
 - Маніфест є у вихідному коді; переконайтеся, що він не оголошує жодних дозволів.
 - Content-Security-Policy WebUI є у вихідному коді; переконайтеся, що вона блокує кожне віддалене
   походження.
-- Вбудовані бінарні файли задокументовано з контрольними сумами в [Вбудовані бінарні файли](BINARIES).
+- Вбудовані бінарні файли задокументовано з контрольними сумами в [Вбудовані бінарні файли](uk-BINARIES).
 
 <!-- doc-footer -->
 
 ---
 
-> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](CONTRIBUTING)._
+> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](uk-CONTRIBUTING)._

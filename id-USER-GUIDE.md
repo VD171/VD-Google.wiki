@@ -1,4 +1,4 @@
-> **Languages:** [English](USER-GUIDE) · [العربية](USER-GUIDE) · [Čeština](USER-GUIDE) · [Deutsch](USER-GUIDE) · [Español](USER-GUIDE) · [فارسی](USER-GUIDE) · [Français](USER-GUIDE) · [हिन्दी](USER-GUIDE) · Bahasa Indonesia · [Italiano](USER-GUIDE) · [日本語](USER-GUIDE) · [한국어](USER-GUIDE) · [Nederlands](USER-GUIDE) · [Polski](USER-GUIDE) · [Português](USER-GUIDE) · [Русский](USER-GUIDE) · [Svenska](USER-GUIDE) · [ไทย](USER-GUIDE) · [Türkçe](USER-GUIDE) · [Українська](USER-GUIDE) · [Tiếng Việt](USER-GUIDE) · [中文](USER-GUIDE)
+**Languages:** [English](USER-GUIDE) | [العربية](ar-USER-GUIDE) | [Čeština](cs-USER-GUIDE) | [Deutsch](de-USER-GUIDE) | [Español](es-USER-GUIDE) | [فارسی](fa-USER-GUIDE) | [Français](fr-USER-GUIDE) | [हिन्दी](hi-USER-GUIDE) | Bahasa Indonesia | [Italiano](it-USER-GUIDE) | [日本語](ja-USER-GUIDE) | [한국어](ko-USER-GUIDE) | [Nederlands](nl-USER-GUIDE) | [Polski](pl-USER-GUIDE) | [Português](pt-USER-GUIDE) | [Русский](ru-USER-GUIDE) | [Svenska](sv-USER-GUIDE) | [ไทย](th-USER-GUIDE) | [Türkçe](tr-USER-GUIDE) | [](uk-USER-GUIDE) | [Tiếng Việt](vi-USER-GUIDE) | [中文](zh-USER-GUIDE)
 
 ---
 
@@ -129,4 +129,4 @@ VD Google berbicara dalam 21 bahasa. Pilih bahasa Anda saat pertama kali dijalan
 
 ---
 
-> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](CONTRIBUTING)._
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](id-CONTRIBUTING)._

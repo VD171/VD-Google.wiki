@@ -1,4 +1,4 @@
-> **Languages:** [English](BINARIES) · [العربية](BINARIES) · [Čeština](BINARIES) · [Deutsch](BINARIES) · [Español](BINARIES) · [فارسی](BINARIES) · [Français](BINARIES) · [हिन्दी](BINARIES) · [Bahasa Indonesia](BINARIES) · [Italiano](BINARIES) · [日本語](BINARIES) · [한국어](BINARIES) · [Nederlands](BINARIES) · [Polski](BINARIES) · [Português](BINARIES) · [Русский](BINARIES) · [Svenska](BINARIES) · [ไทย](BINARIES) · [Türkçe](BINARIES) · Українська · [Tiếng Việt](BINARIES) · [中文](BINARIES)
+**Languages:** [English](BINARIES) | [العربية](ar-BINARIES) | [Čeština](cs-BINARIES) | [Deutsch](de-BINARIES) | [Español](es-BINARIES) | [فارسی](fa-BINARIES) | [Français](fr-BINARIES) | [हिन्दी](hi-BINARIES) | [Bahasa Indonesia](id-BINARIES) | [Italiano](it-BINARIES) | [日本語](ja-BINARIES) | [한국어](ko-BINARIES) | [Nederlands](nl-BINARIES) | [Polski](pl-BINARIES) | [Português](pt-BINARIES) | [Русский](ru-BINARIES) | [Svenska](sv-BINARIES) | [ไทย](th-BINARIES) | [Türkçe](tr-BINARIES) |  | [Tiếng Việt](vi-BINARIES) | [中文](zh-BINARIES)
 
 ---
 
@@ -14,7 +14,7 @@ VD Google обіцяє, що всередині нього не постачає
 VD Google постачає рівно один нативний інструмент: команду `sqlite3`, разом із невеликим набором
 спільних бібліотек, які їй потрібні. Вона необхідна, тому що власний фреймворковий SQLite в
 Android на деяких ROM виробників не може відкривати бази даних інших застосунків, через що VD
-Google на таких пристроях нічого не читав би. Дивіться [Архітектуру](ARCHITECTURE), чому так.
+Google на таких пристроях нічого не читав би. Дивіться [Архітектуру](uk-ARCHITECTURE), чому так.
 
 - **Отримано з upstream, ніколи з пристрою.** `sqlite3` та його бібліотеки походять з
   офіційного репозиторію пакетів **Termux** (`packages.termux.dev/apt`), з підписаних
@@ -101,4 +101,4 @@ VD Google читати ті самі значення на кожному при
 
 ---
 
-> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](CONTRIBUTING)._
+> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](uk-CONTRIBUTING)._

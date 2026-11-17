@@ -1,4 +1,4 @@
-> **Languages:** [English](ARCHITECTURE) · [العربية](ARCHITECTURE) · [Čeština](ARCHITECTURE) · [Deutsch](ARCHITECTURE) · [Español](ARCHITECTURE) · [فارسی](ARCHITECTURE) · [Français](ARCHITECTURE) · [हिन्दी](ARCHITECTURE) · Bahasa Indonesia · [Italiano](ARCHITECTURE) · [日本語](ARCHITECTURE) · [한국어](ARCHITECTURE) · [Nederlands](ARCHITECTURE) · [Polski](ARCHITECTURE) · [Português](ARCHITECTURE) · [Русский](ARCHITECTURE) · [Svenska](ARCHITECTURE) · [ไทย](ARCHITECTURE) · [Türkçe](ARCHITECTURE) · [Українська](ARCHITECTURE) · [Tiếng Việt](ARCHITECTURE) · [中文](ARCHITECTURE)
+**Languages:** [English](ARCHITECTURE) | [العربية](ar-ARCHITECTURE) | [Čeština](cs-ARCHITECTURE) | [Deutsch](de-ARCHITECTURE) | [Español](es-ARCHITECTURE) | [فارسی](fa-ARCHITECTURE) | [Français](fr-ARCHITECTURE) | [हिन्दी](hi-ARCHITECTURE) | Bahasa Indonesia | [Italiano](it-ARCHITECTURE) | [日本語](ja-ARCHITECTURE) | [한국어](ko-ARCHITECTURE) | [Nederlands](nl-ARCHITECTURE) | [Polski](pl-ARCHITECTURE) | [Português](pt-ARCHITECTURE) | [Русский](ru-ARCHITECTURE) | [Svenska](sv-ARCHITECTURE) | [ไทย](th-ARCHITECTURE) | [Türkçe](tr-ARCHITECTURE) | [](uk-ARCHITECTURE) | [Tiếng Việt](vi-ARCHITECTURE) | [中文](zh-ARCHITECTURE)
 
 ---
 
@@ -22,13 +22,13 @@ Keduanya dihasilkan dari satu set string bersama dalam 21 bahasa, sehingga sebua
 
 ## Membaca basis data: sqlite3 yang disertakan
 
-Sebagian status yang dibaca VD Google tersimpan dalam basis data SQLite milik aplikasi Google. Android menyertakan SQLite-nya sendiri, tetapi SQLite kerangka kerja tidak andal untuk membuka salinan basis data aplikasi lain yang disalin ke samping: pada sejumlah ROM pabrikan ia gagal untuk *setiap* basis data, dan tidak mengembalikan apa pun. Agar membaca dengan cara yang sama di setiap perangkat, VD Google menyertakan biner `sqlite3`-nya sendiri (arm64 dan arm32) dan menjalankan kueri melaluinya sebagai root. Aplikasi dan WebUI menggunakan biner yang identik, sehingga keduanya selalu membaca mesin yang sama dan hasil yang sama. Asal-usul dan checksum biner itu didokumentasikan di [Biner yang disertakan](BINARIES).
+Sebagian status yang dibaca VD Google tersimpan dalam basis data SQLite milik aplikasi Google. Android menyertakan SQLite-nya sendiri, tetapi SQLite kerangka kerja tidak andal untuk membuka salinan basis data aplikasi lain yang disalin ke samping: pada sejumlah ROM pabrikan ia gagal untuk *setiap* basis data, dan tidak mengembalikan apa pun. Agar membaca dengan cara yang sama di setiap perangkat, VD Google menyertakan biner `sqlite3`-nya sendiri (arm64 dan arm32) dan menjalankan kueri melaluinya sebagai root. Aplikasi dan WebUI menggunakan biner yang identik, sehingga keduanya selalu membaca mesin yang sama dan hasil yang sama. Asal-usul dan checksum biner itu didokumentasikan di [Biner yang disertakan](id-BINARIES).
 
 Pembacaan menyalin basis data ke samping sebelum membukanya, tidak pernah menyentuh berkas langsung, dan tidak pernah menyalin indeks memori-bersama, yang bisa dilaporkan rusak oleh basis data yang sedang berjalan.
 
 ## Sinyal RCS
 
-Bagian tersulit dalam membaca RCS secara jujur adalah bahwa flag yang tampak jelas justru berbohong. Flag "available" sederhana, flag fitur, dan status provisioning semuanya bisa terbaca negatif pada sebuah jalur tempat RCS bekerja dengan sempurna, karena itu adalah cache atau karena jalur tersebut berjalan di backend Google sendiri (Jibe) alih-alih di jaringan IMS operator. VD Google menghitung satu putusan **Connection** dari konfigurasi obrolan yang sebenarnya dan mesin provisioning, yang tetap benar lintas versi Android dan Google Messages, serta menampilkan flag-flag yang berbohong itu dengan label jelas sebagai tersimpan agar memberi informasi tanpa menyesatkan. Lihat [panduan pengguna](USER-GUIDE) untuk arti setiap baris.
+Bagian tersulit dalam membaca RCS secara jujur adalah bahwa flag yang tampak jelas justru berbohong. Flag "available" sederhana, flag fitur, dan status provisioning semuanya bisa terbaca negatif pada sebuah jalur tempat RCS bekerja dengan sempurna, karena itu adalah cache atau karena jalur tersebut berjalan di backend Google sendiri (Jibe) alih-alih di jaringan IMS operator. VD Google menghitung satu putusan **Connection** dari konfigurasi obrolan yang sebenarnya dan mesin provisioning, yang tetap benar lintas versi Android dan Google Messages, serta menampilkan flag-flag yang berbohong itu dengan label jelas sebagai tersimpan agar memberi informasi tanpa menyesatkan. Lihat [panduan pengguna](id-USER-GUIDE) untuk arti setiap baris.
 
 ## Ekspor
 
@@ -45,4 +45,4 @@ Ekspor adalah snapshot JSON yang telah dibersihkan. Sebuah penyanitasi berjalan 
 
 ---
 
-> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](CONTRIBUTING)._
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](id-CONTRIBUTING)._

@@ -1,4 +1,4 @@
-> **Languages:** [English](ARCHITECTURE) · [العربية](ARCHITECTURE) · [Čeština](ARCHITECTURE) · [Deutsch](ARCHITECTURE) · [Español](ARCHITECTURE) · [فارسی](ARCHITECTURE) · [Français](ARCHITECTURE) · [हिन्दी](ARCHITECTURE) · [Bahasa Indonesia](ARCHITECTURE) · [Italiano](ARCHITECTURE) · [日本語](ARCHITECTURE) · [한국어](ARCHITECTURE) · [Nederlands](ARCHITECTURE) · [Polski](ARCHITECTURE) · [Português](ARCHITECTURE) · [Русский](ARCHITECTURE) · [Svenska](ARCHITECTURE) · [ไทย](ARCHITECTURE) · [Türkçe](ARCHITECTURE) · Українська · [Tiếng Việt](ARCHITECTURE) · [中文](ARCHITECTURE)
+**Languages:** [English](ARCHITECTURE) | [العربية](ar-ARCHITECTURE) | [Čeština](cs-ARCHITECTURE) | [Deutsch](de-ARCHITECTURE) | [Español](es-ARCHITECTURE) | [فارسی](fa-ARCHITECTURE) | [Français](fr-ARCHITECTURE) | [हिन्दी](hi-ARCHITECTURE) | [Bahasa Indonesia](id-ARCHITECTURE) | [Italiano](it-ARCHITECTURE) | [日本語](ja-ARCHITECTURE) | [한국어](ko-ARCHITECTURE) | [Nederlands](nl-ARCHITECTURE) | [Polski](pl-ARCHITECTURE) | [Português](pt-ARCHITECTURE) | [Русский](ru-ARCHITECTURE) | [Svenska](sv-ARCHITECTURE) | [ไทย](th-ARCHITECTURE) | [Türkçe](tr-ARCHITECTURE) |  | [Tiếng Việt](vi-ARCHITECTURE) | [中文](zh-ARCHITECTURE)
 
 ---
 
@@ -43,7 +43,7 @@ Google. Android постачає власний SQLite, але SQLite фрейм
 власний бінарний файл `sqlite3` (arm64 та arm32) і виконує запити через нього як root. Застосунок
 та WebUI використовують ідентичний бінарний файл, тож вони завжди читають той самий рушій і той самий
 результат. Походження та контрольні суми цього бінарного файлу задокументовано в
-[Вбудовані бінарні файли](BINARIES).
+[Вбудовані бінарні файли](uk-BINARIES).
 
 Читання копіюють базу даних убік перед її відкриттям, ніколи не торкаючись живого файлу, і ніколи
 не копіюють індекс спільної пам'яті, який запущена база даних може повідомити як пошкоджений.
@@ -57,7 +57,7 @@ Google (Jibe), а не через мережу IMS оператора. VD Google
 єдиний вердикт **З'єднання** з реальної конфігурації чату та рушія забезпечення,
 який залишається правильним у всіх версіях Android та Google Messages, і подає
 брехливі прапорці чітко позначеними як кешовані, тож вони інформують, не вводячи в оману. Дивіться
-[посібник користувача](USER-GUIDE) щодо того, що означає кожен рядок.
+[посібник користувача](uk-USER-GUIDE) щодо того, що означає кожен рядок.
 
 ## Експорт
 
@@ -79,4 +79,4 @@ Google (Jibe), а не через мережу IMS оператора. VD Google
 
 ---
 
-> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](CONTRIBUTING)._
+> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](uk-CONTRIBUTING)._

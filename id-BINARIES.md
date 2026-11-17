@@ -1,4 +1,4 @@
-> **Languages:** [English](BINARIES) · [العربية](BINARIES) · [Čeština](BINARIES) · [Deutsch](BINARIES) · [Español](BINARIES) · [فارسی](BINARIES) · [Français](BINARIES) · [हिन्दी](BINARIES) · Bahasa Indonesia · [Italiano](BINARIES) · [日本語](BINARIES) · [한국어](BINARIES) · [Nederlands](BINARIES) · [Polski](BINARIES) · [Português](BINARIES) · [Русский](BINARIES) · [Svenska](BINARIES) · [ไทย](BINARIES) · [Türkçe](BINARIES) · [Українська](BINARIES) · [Tiếng Việt](BINARIES) · [中文](BINARIES)
+**Languages:** [English](BINARIES) | [العربية](ar-BINARIES) | [Čeština](cs-BINARIES) | [Deutsch](de-BINARIES) | [Español](es-BINARIES) | [فارسی](fa-BINARIES) | [Français](fr-BINARIES) | [हिन्दी](hi-BINARIES) | Bahasa Indonesia | [Italiano](it-BINARIES) | [日本語](ja-BINARIES) | [한국어](ko-BINARIES) | [Nederlands](nl-BINARIES) | [Polski](pl-BINARIES) | [Português](pt-BINARIES) | [Русский](ru-BINARIES) | [Svenska](sv-BINARIES) | [ไทย](th-BINARIES) | [Türkçe](tr-BINARIES) | [](uk-BINARIES) | [Tiếng Việt](vi-BINARIES) | [中文](zh-BINARIES)
 
 ---
 
@@ -8,7 +8,7 @@ VD Google berjanji bahwa tidak ada yang buram dikirim di dalamnya. Ia berjalan s
 
 ## Prinsip
 
-VD Google menyertakan tepat satu alat native: perintah `sqlite3`, beserta sekumpulan kecil pustaka bersama yang dibutuhkannya. Ia diperlukan karena SQLite kerangka kerja Android sendiri gagal membuka basis data aplikasi lain pada sejumlah ROM pabrikan, yang akan membuat VD Google tidak membaca apa pun di perangkat tersebut. Lihat [Arsitektur](ARCHITECTURE) untuk alasannya.
+VD Google menyertakan tepat satu alat native: perintah `sqlite3`, beserta sekumpulan kecil pustaka bersama yang dibutuhkannya. Ia diperlukan karena SQLite kerangka kerja Android sendiri gagal membuka basis data aplikasi lain pada sejumlah ROM pabrikan, yang akan membuat VD Google tidak membaca apa pun di perangkat tersebut. Lihat [Arsitektur](id-ARCHITECTURE) untuk alasannya.
 
 - **Diambil dari upstream, tidak pernah dari perangkat.** `sqlite3` dan pustakanya berasal dari repositori paket **Termux** resmi (`packages.termux.dev/apt`), paket `.deb` yang telah ditandatangani, tidak pernah disalin dari Termux yang terpasang di suatu ponsel.
 - **Byte yang sama di mana-mana.** Berkas yang identik dikirim dalam aplikasi (di bawah `assets/bin/`) dan dalam modul WebUI (di bawah `bin/`), sehingga keduanya membaca melalui satu mesin dan sepakat.
@@ -71,4 +71,4 @@ Setiap hash harus cocok dengan daftar di atas, dan salinan aplikasi dan WebUI ha
 
 ---
 
-> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](CONTRIBUTING)._
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](id-CONTRIBUTING)._

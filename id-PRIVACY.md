@@ -1,4 +1,4 @@
-> **Languages:** [English](PRIVACY) · [العربية](PRIVACY) · [Čeština](PRIVACY) · [Deutsch](PRIVACY) · [Español](PRIVACY) · [فارسی](PRIVACY) · [Français](PRIVACY) · [हिन्दी](PRIVACY) · Bahasa Indonesia · [Italiano](PRIVACY) · [日本語](PRIVACY) · [한국어](PRIVACY) · [Nederlands](PRIVACY) · [Polski](PRIVACY) · [Português](PRIVACY) · [Русский](PRIVACY) · [Svenska](PRIVACY) · [ไทย](PRIVACY) · [Türkçe](PRIVACY) · [Українська](PRIVACY) · [Tiếng Việt](PRIVACY) · [中文](PRIVACY)
+**Languages:** [English](PRIVACY) | [العربية](ar-PRIVACY) | [Čeština](cs-PRIVACY) | [Deutsch](de-PRIVACY) | [Español](es-PRIVACY) | [فارسی](fa-PRIVACY) | [Français](fr-PRIVACY) | [हिन्दी](hi-PRIVACY) | Bahasa Indonesia | [Italiano](it-PRIVACY) | [日本語](ja-PRIVACY) | [한국어](ko-PRIVACY) | [Nederlands](nl-PRIVACY) | [Polski](pl-PRIVACY) | [Português](pt-PRIVACY) | [Русский](ru-PRIVACY) | [Svenska](sv-PRIVACY) | [ไทย](th-PRIVACY) | [Türkçe](tr-PRIVACY) | [](uk-PRIVACY) | [Tiếng Việt](vi-PRIVACY) | [中文](zh-PRIVACY)
 
 ---
 
@@ -42,10 +42,10 @@ Anda tidak harus mempercayai semua ini begitu saja:
 - Sumbernya publik: <https://github.com/VD171/VD-Google>.
 - Manifes ada di dalam sumber; pastikan ia tidak mendeklarasikan izin apa pun.
 - Content-Security-Policy WebUI ada di dalam sumber; pastikan ia memblokir setiap origin jarak jauh.
-- Biner yang disertakan didokumentasikan dengan checksum di [Biner yang disertakan](BINARIES).
+- Biner yang disertakan didokumentasikan dengan checksum di [Biner yang disertakan](id-BINARIES).
 
 <!-- doc-footer -->
 
 ---
 
-> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](CONTRIBUTING)._
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](id-CONTRIBUTING)._

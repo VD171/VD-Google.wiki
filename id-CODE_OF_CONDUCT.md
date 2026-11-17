@@ -1,4 +1,4 @@
-> **Languages:** [English](CODE_OF_CONDUCT) · [العربية](CODE_OF_CONDUCT) · [Čeština](CODE_OF_CONDUCT) · [Deutsch](CODE_OF_CONDUCT) · [Español](CODE_OF_CONDUCT) · [فارسی](CODE_OF_CONDUCT) · [Français](CODE_OF_CONDUCT) · [हिन्दी](CODE_OF_CONDUCT) · Bahasa Indonesia · [Italiano](CODE_OF_CONDUCT) · [日本語](CODE_OF_CONDUCT) · [한국어](CODE_OF_CONDUCT) · [Nederlands](CODE_OF_CONDUCT) · [Polski](CODE_OF_CONDUCT) · [Português](CODE_OF_CONDUCT) · [Русский](CODE_OF_CONDUCT) · [Svenska](CODE_OF_CONDUCT) · [ไทย](CODE_OF_CONDUCT) · [Türkçe](CODE_OF_CONDUCT) · [Українська](CODE_OF_CONDUCT) · [Tiếng Việt](CODE_OF_CONDUCT) · [中文](CODE_OF_CONDUCT)
+**Languages:** [English](CODE_OF_CONDUCT) | [العربية](ar-CODE_OF_CONDUCT) | [Čeština](cs-CODE_OF_CONDUCT) | [Deutsch](de-CODE_OF_CONDUCT) | [Español](es-CODE_OF_CONDUCT) | [فارسی](fa-CODE_OF_CONDUCT) | [Français](fr-CODE_OF_CONDUCT) | [हिन्दी](hi-CODE_OF_CONDUCT) | Bahasa Indonesia | [Italiano](it-CODE_OF_CONDUCT) | [日本語](ja-CODE_OF_CONDUCT) | [한국어](ko-CODE_OF_CONDUCT) | [Nederlands](nl-CODE_OF_CONDUCT) | [Polski](pl-CODE_OF_CONDUCT) | [Português](pt-CODE_OF_CONDUCT) | [Русский](ru-CODE_OF_CONDUCT) | [Svenska](sv-CODE_OF_CONDUCT) | [ไทย](th-CODE_OF_CONDUCT) | [Türkçe](tr-CODE_OF_CONDUCT) | [](uk-CODE_OF_CONDUCT) | [Tiếng Việt](vi-CODE_OF_CONDUCT) | [中文](zh-CODE_OF_CONDUCT)
 
 ---
 
@@ -36,4 +36,4 @@ Kode etik ini diadaptasi dari [Contributor Covenant](https://www.contributor-cov
 
 ---
 
-> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](CONTRIBUTING)._
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](id-CONTRIBUTING)._
