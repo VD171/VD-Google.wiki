@@ -20,3 +20,9 @@
 Alle talen: [[Languages]]
 
 > Deze wiki wordt gegenereerd uit de map docs/ van de repository.
+
+<!-- doc-footer -->
+
+---
+
+> _Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom; zie [CONTRIBUTING.md](nl-CONTRIBUTING)._

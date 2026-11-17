@@ -2,6 +2,10 @@
 
 ---
 
+**Languages:** [English](PRIVACY) | [العربية](ar-PRIVACY) | [Čeština](cs-PRIVACY) | [Deutsch](de-PRIVACY) | [Español](es-PRIVACY) | [فارسی](fa-PRIVACY) | [Français](fr-PRIVACY) | [हिन्दी](hi-PRIVACY) | Bahasa Indonesia | [Italiano](it-PRIVACY) | [日本語](ja-PRIVACY) | [한국어](ko-PRIVACY) | [Nederlands](nl-PRIVACY) | [Polski](pl-PRIVACY) | [Português](pt-PRIVACY) | [Русский](ru-PRIVACY) | [Svenska](sv-PRIVACY) | [ไทย](th-PRIVACY) | [Türkçe](tr-PRIVACY) | [Tiếng Việt](vi-PRIVACY) | [中文](zh-PRIVACY)
+
+---
+
 # Privasi
 
 Privasi bukanlah sebuah fitur VD Google: itulah seluruh inti dari keberadaannya. Halaman ini menyatakan persis apa yang aplikasi lakukan dan tidak lakukan terhadap data Anda, dalam istilah yang jelas yang bisa Anda verifikasi.

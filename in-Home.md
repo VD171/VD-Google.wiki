@@ -4,19 +4,23 @@
 
 # VD Google
 
-  VD GOOGLE: RCS, Google Wallet dan atestasi Play Integrity, dibaca di perangkat.
-
 ## Dokumentasi
 
-- [[Panduan pengguna VD Google|in-USER-GUIDE]]
-- [[Arsitektur|in-ARCHITECTURE]]
-- [[Privasi|in-PRIVACY]]
-- [[Biner yang disertakan: asal-usul dan audit|in-BINARIES]]
-- [[Struktur berkas|in-FILE-STRUCTURE]]
-- [[Berkontribusi|in-CONTRIBUTING]]
-- [[Kode etik|in-CODE_OF_CONDUCT]]
-- [[Kebijakan keamanan|in-SECURITY]]
+- [[USER-GUIDE|in-USER-GUIDE]]
+- [[ARCHITECTURE|in-ARCHITECTURE]]
+- [[PRIVACY|in-PRIVACY]]
+- [[BINARIES|in-BINARIES]]
+- [[FILE-STRUCTURE|in-FILE-STRUCTURE]]
+- [[CONTRIBUTING|in-CONTRIBUTING]]
+- [[CODE_OF_CONDUCT|in-CODE_OF_CONDUCT]]
+- [[SECURITY|in-SECURITY]]
 
 Semua bahasa: [[Languages]]
 
 > Wiki ini dihasilkan dari folder docs/ di repositori.
+
+<!-- doc-footer -->
+
+---
+
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](in-CONTRIBUTING)._

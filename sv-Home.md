@@ -20,3 +20,9 @@
 Alla språk: [[Languages]]
 
 > Den här wikin genereras från mappen docs/ i arkivet.
+
+<!-- doc-footer -->
+
+---
+
+> _Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar välkomnas; se [CONTRIBUTING.md](sv-CONTRIBUTING)._

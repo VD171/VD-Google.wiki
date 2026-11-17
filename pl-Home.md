@@ -20,3 +20,9 @@
 Wszystkie języki: [[Languages]]
 
 > Ta wiki jest generowana z katalogu docs/ w repozytorium.
+
+<!-- doc-footer -->
+
+---
+
+> _Ta dokumentacja została wygenerowana za pomocą Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane; zobacz [CONTRIBUTING.md](pl-CONTRIBUTING)._
