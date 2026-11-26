@@ -4,7 +4,7 @@
 
 # VD Google
 
-  VD GOOGLE: RCS, Google Ví và chứng thực Play Integrity, đọc trên thiết bị.
+  ======================================================================
 
 ## Tài liệu
 
@@ -16,6 +16,7 @@
 - [[Đóng góp|vi-CONTRIBUTING]]
 - [[Quy tắc ứng xử|vi-CODE_OF_CONDUCT]]
 - [[Chính sách bảo mật|vi-SECURITY]]
+- [[Tác nhân AI|vi-AI-AGENTS]]
 
 Tất cả ngôn ngữ: [[Languages]]
 

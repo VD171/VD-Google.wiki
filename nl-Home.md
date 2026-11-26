@@ -4,7 +4,7 @@
 
 # VD Google
 
-  VD GOOGLE: RCS, Google Wallet en Play Integrity-attestaties, gelezen op het toestel.
+  ======================================================================
 
 ## Documentatie
 
@@ -16,6 +16,7 @@
 - [[Bijdragen|nl-CONTRIBUTING]]
 - [[Gedragscode|nl-CODE_OF_CONDUCT]]
 - [[Beveiligingsbeleid|nl-SECURITY]]
+- [[AI-agents|nl-AI-AGENTS]]
 
 Alle talen: [[Languages]]
 

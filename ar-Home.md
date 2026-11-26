@@ -4,7 +4,7 @@
 
 # VD Google
 
-  VD GOOGLE: قراءة RCS وGoogle Wallet وإثباتات Play Integrity على الجهاز.
+  ======================================================================
 
 ## التوثيق
 
@@ -16,6 +16,7 @@
 - [[المساهمة|ar-CONTRIBUTING]]
 - [[مدونة السلوك|ar-CODE_OF_CONDUCT]]
 - [[سياسة الأمان|ar-SECURITY]]
+- [[وكلاء الذكاء الاصطناعي|ar-AI-AGENTS]]
 
 كل اللغات: [[Languages]]
 

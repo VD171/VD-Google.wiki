@@ -10,7 +10,7 @@ Dokumentation und Code.
 ## Grundregeln
 
 - **VD Google liest die Wahrheit und fälscht niemals etwas.** Beiträge müssen das so bewahren. Ein
-  echtes Negativ bleibt negativ; ein veralteter Cache wird als zwischengespeichert gekennzeichnet;
+  echtes Negativ bleibt negativ, ein veralteter Cache wird als zwischengespeichert gekennzeichnet;
   ein fehlender Wert ist Unbekannt. Schwäche eine Lesung nicht ab, damit sie schöner aussieht.
 - **Privatsphäre ist absolut.** Die App deklariert keine Berechtigungen und die WebUI kontaktiert
   keine entfernte Herkunft. Füge niemals eine Berechtigung, einen Netzwerkaufruf oder irgendetwas
@@ -38,7 +38,7 @@ dafür gebaut.
 ## Code
 
 - Baue Release, niemals Debug. Teste auf einem echten, gerooteten Gerät.
-- Halte Kommentare aus dem Code heraus; Namen erklären die Absicht. Der einzige Header ist das
+- Halte Kommentare aus dem Code heraus, Namen erklären die Absicht. Der einzige Header ist das
   Lizenz-Banner am Anfang jeder Quelldatei.
 - Triff den bestehenden Stil und halte Änderungen fokussiert.
 
@@ -51,4 +51,4 @@ Projekts lizenziert ist.
 
 ---
 
-> _Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen; siehe [CONTRIBUTING.md](de-CONTRIBUTING)._
+> _Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen, siehe [CONTRIBUTING.md](de-CONTRIBUTING)._

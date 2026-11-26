@@ -6,4 +6,5 @@
 - [[CONTRIBUTING]]
 - [[CODE_OF_CONDUCT]]
 - [[SECURITY]]
+- [[AI-AGENTS]]
 - [[Languages]]

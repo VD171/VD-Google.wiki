@@ -4,7 +4,7 @@
 
 # VD Google
 
-  VD GOOGLE: RCS, Google Wallet та атестації Play Integrity, зчитані на пристрої.
+  ======================================================================
 
 ## Документація
 
@@ -16,6 +16,7 @@
 - [[Внесок|uk-CONTRIBUTING]]
 - [[Кодекс поведінки|uk-CODE_OF_CONDUCT]]
 - [[Політика безпеки|uk-SECURITY]]
+- [[Агенти ШІ|uk-AI-AGENTS]]
 
 Усі мови: [[Languages]]
 

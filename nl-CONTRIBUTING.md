@@ -10,7 +10,7 @@ documentatie en code.
 ## Basisregels
 
 - **VD Google leest de waarheid en vervalst nooit iets.** Bijdragen moeten dat zo houden.
-  Een echte negatief blijft negatief; een verouderde cache wordt gecachet gelabeld; een
+  Een echte negatief blijft negatief, een verouderde cache wordt gecachet gelabeld, een
   ontbrekende waarde is Unknown. Zwak een aflezing niet af om er mooier uit te laten zien.
 - **Privacy is absoluut.** De app declareert geen permissies en de WebUI contacteert geen
   externe oorsprong. Voeg nooit een permissie, een netwerkoproep, of iets dat gegevens van
@@ -38,7 +38,7 @@ is precies hiervoor gemaakt.
 ## Code
 
 - Bouw release, nooit debug. Test op een echt, geroot toestel.
-- Houd commentaar uit de code; namen verklaren de bedoeling. De enige header is de
+- Houd commentaar uit de code, namen verklaren de bedoeling. De enige header is de
   licentiebanner bovenaan elk bronbestand.
 - Sluit aan bij de bestaande stijl en houd wijzigingen gericht.
 
@@ -51,4 +51,4 @@ Door bij te dragen ga je ermee akkoord dat jouw bijdrage wordt gelicentieerd ond
 
 ---
 
-> _Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom; zie [CONTRIBUTING.md](nl-CONTRIBUTING)._
+> _Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom, zie [CONTRIBUTING.md](nl-CONTRIBUTING)._

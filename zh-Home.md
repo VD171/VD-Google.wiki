@@ -4,7 +4,7 @@
 
 # VD Google
 
-  VD GOOGLE: 在本机读取 RCS、Google 钱包与 Play Integrity 认证。
+  ======================================================================
 
 ## 文档
 
@@ -16,6 +16,7 @@
 - [[贡献|zh-CONTRIBUTING]]
 - [[行为准则|zh-CODE_OF_CONDUCT]]
 - [[安全策略|zh-SECURITY]]
+- [[AI 代理|zh-AI-AGENTS]]
 
 所有语言: [[Languages]]
 

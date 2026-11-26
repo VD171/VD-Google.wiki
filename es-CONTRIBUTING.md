@@ -10,7 +10,7 @@ errores, documentación y código.
 ## Reglas básicas
 
 - **VD Google lee la verdad y nunca falsifica nada.** Las contribuciones deben mantenerlo así. Un
-  negativo real sigue siendo negativo; una caché obsoleta se etiqueta como almacenada en caché; un
+  negativo real sigue siendo negativo, una caché obsoleta se etiqueta como almacenada en caché, un
   valor ausente es Desconocido. No suavices una lectura para que se vea mejor.
 - **La privacidad es absoluta.** La app no declara permisos y la WebUI no contacta ningún origen
   remoto. Nunca agregues un permiso, una llamada de red ni nada que envíe datos fuera del
@@ -37,7 +37,7 @@ exportación está hecha exactamente para esto.
 ## Código
 
 - Compila en release, nunca en debug. Prueba en un dispositivo real con root.
-- Mantén los comentarios fuera del código; los nombres explican la intención. El único encabezado es
+- Mantén los comentarios fuera del código, los nombres explican la intención. El único encabezado es
   el banner de licencia al principio de cada archivo fuente.
 - Ajústate al estilo existente y mantén los cambios enfocados.
 
@@ -50,4 +50,4 @@ proyecto.
 
 ---
 
-> _Esta documentación se generó con Claude (Anthropic) y la mantiene VD171. Las correcciones y mejoras son bienvenidas; consulta [CONTRIBUTING.md](es-CONTRIBUTING)._
+> _Esta documentación se generó con Claude (Anthropic) y la mantiene VD171. Las correcciones y mejoras son bienvenidas, consulta [CONTRIBUTING.md](es-CONTRIBUTING)._

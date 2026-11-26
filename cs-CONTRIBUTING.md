@@ -10,8 +10,8 @@ dokumentace a kód.
 ## Základní pravidla
 
 - **VD Google čte pravdu a nikdy nic nefalšuje.** Příspěvky to tak musí zachovat.
-  Skutečné záporné zjištění zůstává záporné; zastaralá mezipaměť je označena jako uložená
-  v mezipaměti; chybějící hodnota je Neznámé. Nezměkčujte čtení, aby vypadalo hezčeji.
+  Skutečné záporné zjištění zůstává záporné, zastaralá mezipaměť je označena jako uložená
+  v mezipaměti, chybějící hodnota je Neznámé. Nezměkčujte čtení, aby vypadalo hezčeji.
 - **Soukromí je absolutní.** Aplikace nedeklaruje žádná oprávnění a WebUI nekontaktuje
   žádný vzdálený původ. Nikdy nepřidávejte oprávnění, síťové volání ani cokoli, co posílá
   data mimo zařízení.
@@ -38,7 +38,7 @@ k tomuto.
 ## Kód
 
 - Sestavujte release, nikdy debug. Testujte na skutečném rootnutém zařízení.
-- Komentáře v kódu nenechávejte; záměr vysvětlují názvy. Jediným hlavičkovým textem je
+- Komentáře v kódu nenechávejte, záměr vysvětlují názvy. Jediným hlavičkovým textem je
   banner licence na začátku každého zdrojového souboru.
 - Držte se stávajícího stylu a udržujte změny soustředěné.
 
@@ -51,4 +51,4 @@ Přispěním souhlasíte s tím, že váš příspěvek je licencován pod proje
 
 ---
 
-> _Tato dokumentace byla vytvořena pomocí Claude (Anthropic) a spravuje ji VD171. Opravy a vylepšení jsou vítány; viz [CONTRIBUTING.md](cs-CONTRIBUTING)._
+> _Tato dokumentace byla vytvořena pomocí Claude (Anthropic) a spravuje ji VD171. Opravy a vylepšení jsou vítány, viz [CONTRIBUTING.md](cs-CONTRIBUTING)._

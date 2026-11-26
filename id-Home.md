@@ -4,7 +4,7 @@
 
 # VD Google
 
-  VD GOOGLE: RCS, Google Wallet dan atestasi Play Integrity, dibaca di perangkat.
+  ======================================================================
 
 ## Dokumentasi
 
@@ -16,6 +16,7 @@
 - [[Berkontribusi|id-CONTRIBUTING]]
 - [[Kode etik|id-CODE_OF_CONDUCT]]
 - [[Kebijakan keamanan|id-SECURITY]]
+- [[Agen AI|id-AI-AGENTS]]
 
 Semua bahasa: [[Languages]]
 

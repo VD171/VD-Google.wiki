@@ -4,7 +4,7 @@
 
 # Politique de sécurité
 
-VD Google est un outil de confidentialité. Il s'exécute en root et lit un état sensible ; les rapports de sécurité sont donc pris au sérieux.
+VD Google est un outil de confidentialité. Il s'exécute en root et lit un état sensible, les rapports de sécurité sont donc pris au sérieux.
 
 ## Signaler une vulnérabilité
 
@@ -12,7 +12,7 @@ Veuillez signaler les problèmes de sécurité **en privé**, non pas dans un ti
 
 - Écrivez à **vd.priv8@pm.me**.
 - Décrivez le problème, la version concernée, et comment le reproduire.
-- S'il concerne une exposition de données, décrivez la catégorie de problème ; vous n'avez pas besoin de joindre un exploit fonctionnel.
+- S'il concerne une exposition de données, décrivez la catégorie de problème, vous n'avez pas besoin de joindre un exploit fonctionnel.
 
 Vous recevrez une réponse dès que possible. Veuillez accorder un délai raisonnable pour corriger le problème avant toute divulgation publique.
 
@@ -37,4 +37,4 @@ Seule la dernière version publiée est prise en charge. Veuillez reproduire le 
 
 ---
 
-> _Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues ; voir [CONTRIBUTING.md](fr-CONTRIBUTING)._
+> _Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues, voir [CONTRIBUTING.md](fr-CONTRIBUTING)._

@@ -4,7 +4,7 @@
 
 # VD Google
 
-  VD GOOGLE: RCS, Google वॉलेट और Play Integrity प्रमाणन, डिवाइस पर पढ़े गए।
+  ======================================================================
 
 ## दस्तावेज़ीकरण
 
@@ -16,6 +16,7 @@
 - [[योगदान|hi-CONTRIBUTING]]
 - [[आचार संहिता|hi-CODE_OF_CONDUCT]]
 - [[सुरक्षा नीति|hi-SECURITY]]
+- [[AI एजेंट|hi-AI-AGENTS]]
 
 सभी भाषाएँ: [[Languages]]
 

@@ -13,7 +13,7 @@ Por favor, relate problemas de segurança **em privado**, não em uma issue púb
 
 - E-mail **vd.priv8@pm.me**.
 - Descreva o problema, a versão afetada e como reproduzi-lo.
-- Se tratar de exposição de dados, descreva a classe do problema; você não precisa anexar
+- Se tratar de exposição de dados, descreva a classe do problema, você não precisa anexar
   um exploit funcional.
 
 Você receberá uma resposta o mais rápido possível. Por favor, dê um prazo razoável para
@@ -48,4 +48,4 @@ recente antes de relatar.
 
 ---
 
-> _Esta documentação foi gerada com o Claude (Anthropic) e é mantida por VD171. Correções e melhorias são bem-vindas; veja [CONTRIBUTING.md](pt-CONTRIBUTING)._
+> _Esta documentação foi gerada com o Claude (Anthropic) e é mantida por VD171. Correções e melhorias são bem-vindas, veja [CONTRIBUTING.md](pt-CONTRIBUTING)._

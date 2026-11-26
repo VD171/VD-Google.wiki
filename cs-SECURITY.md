@@ -13,7 +13,7 @@ Bezpečnostní problémy prosím hlaste **soukromě**, ne ve veřejném issue:
 
 - Pošlete e-mail na **vd.priv8@pm.me**.
 - Popište problém, dotčenou verzi a jak jej reprodukovat.
-- Pokud se týká vystavení dat, popište třídu problému; nemusíte přikládat funkční exploit.
+- Pokud se týká vystavení dat, popište třídu problému, nemusíte přikládat funkční exploit.
 
 Odpověď dostanete co nejdříve. Prosíme, dejte rozumné okno na opravu problému před
 jakýmkoli veřejným zveřejněním.
@@ -45,4 +45,4 @@ nejnovějším sestavení.
 
 ---
 
-> _Tato dokumentace byla vytvořena pomocí Claude (Anthropic) a spravuje ji VD171. Opravy a vylepšení jsou vítány; viz [CONTRIBUTING.md](cs-CONTRIBUTING)._
+> _Tato dokumentace byla vytvořena pomocí Claude (Anthropic) a spravuje ji VD171. Opravy a vylepšení jsou vítány, viz [CONTRIBUTING.md](cs-CONTRIBUTING)._

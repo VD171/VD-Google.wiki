@@ -13,7 +13,7 @@ Por favor reporta los problemas de seguridad **en privado**, no en una incidenci
 
 - Envía un correo a **vd.priv8@pm.me**.
 - Describe el problema, la versión afectada y cómo reproducirlo.
-- Si se trata de una exposición de datos, describe la clase de problema; no necesitas adjuntar un
+- Si se trata de una exposición de datos, describe la clase de problema, no necesitas adjuntar un
   exploit funcional.
 
 Recibirás una respuesta tan pronto como sea posible. Por favor concede un plazo razonable para
@@ -46,4 +46,4 @@ de reportar.
 
 ---
 
-> _Esta documentación se generó con Claude (Anthropic) y la mantiene VD171. Las correcciones y mejoras son bienvenidas; consulta [CONTRIBUTING.md](es-CONTRIBUTING)._
+> _Esta documentación se generó con Claude (Anthropic) y la mantiene VD171. Las correcciones y mejoras son bienvenidas, consulta [CONTRIBUTING.md](es-CONTRIBUTING)._

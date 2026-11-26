@@ -13,7 +13,7 @@ Prosimy zgłaszać problemy bezpieczeństwa **prywatnie**, nie w publicznym zgł
 
 - E-mail **vd.priv8@pm.me**.
 - Opisz problem, dotkniętą wersję i sposób jego odtworzenia.
-- Jeśli dotyczy ujawnienia danych, opisz klasę problemu; nie musisz dołączać działającego
+- Jeśli dotyczy ujawnienia danych, opisz klasę problemu, nie musisz dołączać działającego
   exploita.
 
 Otrzymasz odpowiedź tak szybko, jak to możliwe. Prosimy dać rozsądny czas na naprawę
@@ -48,4 +48,4 @@ kompilacji przed zgłoszeniem.
 
 ---
 
-> _Ta dokumentacja została wygenerowana za pomocą Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane; zobacz [CONTRIBUTING.md](pl-CONTRIBUTING)._
+> _Ta dokumentacja została wygenerowana za pomocą Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane, zobacz [CONTRIBUTING.md](pl-CONTRIBUTING)._

@@ -10,8 +10,8 @@ VD Google'a gösterdiğiniz ilgi için teşekkürler. Katkılar memnuniyetle kar
 ## Temel kurallar
 
 - **VD Google gerçeği okur ve asla hiçbir şeyi taklit etmez.** Katkılar bunu böyle
-  tutmalıdır. Gerçek bir olumsuz, olumsuz kalır; eski bir önbellek, önbelleklenmiş olarak
-  etiketlenir; eksik bir değer Unknown'dır. Bir okumayı daha hoş görünsün diye
+  tutmalıdır. Gerçek bir olumsuz, olumsuz kalır, eski bir önbellek, önbelleklenmiş olarak
+  etiketlenir, eksik bir değer Unknown'dır. Bir okumayı daha hoş görünsün diye
   yumuşatmayın.
 - **Gizlilik mutlaktır.** Uygulama hiçbir izin beyan etmez ve WebUI hiçbir uzak kaynağa
   bağlanmaz. Asla bir izin, bir ağ çağrısı veya verileri cihazdan dışarı gönderen hiçbir
@@ -38,7 +38,7 @@ aktarmanın tanılama bölümü tam da bunun için yapılmıştır.
 ## Kod
 
 - Her zaman release derleyin, asla debug değil. Gerçek, root'lanmış bir cihazda test edin.
-- Yorumları koddan uzak tutun; adlar niyeti açıklar. Tek başlık, her kaynak dosyanın
+- Yorumları koddan uzak tutun, adlar niyeti açıklar. Tek başlık, her kaynak dosyanın
   tepesindeki lisans afişidir.
 - Mevcut stile uyun ve değişiklikleri odaklı tutun.
 
@@ -51,4 +51,4 @@ lisanslandığını kabul etmiş olursunuz.
 
 ---
 
-> _Bu belgeler Claude (Anthropic) ile oluşturulmuş olup VD171 tarafından yürütülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır; bkz. [CONTRIBUTING.md](tr-CONTRIBUTING)._
+> _Bu belgeler Claude (Anthropic) ile oluşturulmuş olup VD171 tarafından yürütülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır, bkz. [CONTRIBUTING.md](tr-CONTRIBUTING)._

@@ -10,7 +10,7 @@ dokumentation och kod.
 ## Grundregler
 
 - **VD Google läser sanningen och förfalskar aldrig något.** Bidrag måste bevara det. Ett
-  verkligt negativt resultat förblir negativt; en inaktuell cache märks som cachad; ett
+  verkligt negativt resultat förblir negativt, en inaktuell cache märks som cachad, ett
   saknat värde är Okänt. Mjuka inte upp en avläsning för att få den att se snyggare ut.
 - **Integritet är absolut.** Appen deklarerar inga behörigheter och WebUI kontaktar inget
   fjärrursprung. Lägg aldrig till en behörighet, ett nätverksanrop eller något som skickar
@@ -38,7 +38,7 @@ just detta.
 ## Kod
 
 - Bygg release, aldrig debug. Testa på en verklig, rootad enhet.
-- Håll kommentarer borta från koden; namnen förklarar avsikten. Den enda rubriken är
+- Håll kommentarer borta från koden, namnen förklarar avsikten. Den enda rubriken är
   licensbannern överst i varje källfil.
 - Matcha den befintliga stilen och håll ändringarna fokuserade.
 
@@ -51,4 +51,4 @@ Genom att bidra godkänner du att ditt bidrag licensieras under projektets
 
 ---
 
-> _Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar välkomnas; se [CONTRIBUTING.md](sv-CONTRIBUTING)._
+> _Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar välkomnas, se [CONTRIBUTING.md](sv-CONTRIBUTING)._

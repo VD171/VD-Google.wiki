@@ -4,7 +4,7 @@
 
 # VD Google
 
-  VD GOOGLE: RCS, Google Wallet y atestaciones de Play Integrity, leídos en el dispositivo.
+  ======================================================================
 
 ## Documentación
 
@@ -16,6 +16,7 @@
 - [[Contribuir|es-CONTRIBUTING]]
 - [[Código de conducta|es-CODE_OF_CONDUCT]]
 - [[Política de seguridad|es-SECURITY]]
+- [[Agentes de IA|es-AI-AGENTS]]
 
 Todos los idiomas: [[Languages]]
 

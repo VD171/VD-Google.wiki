@@ -2,6 +2,7 @@
 
 ## ar
 
+- [[ar-AI-AGENTS]]
 - [[ar-ARCHITECTURE]]
 - [[ar-BINARIES]]
 - [[ar-CODE_OF_CONDUCT]]
@@ -13,6 +14,7 @@
 
 ## cs
 
+- [[cs-AI-AGENTS]]
 - [[cs-ARCHITECTURE]]
 - [[cs-BINARIES]]
 - [[cs-CODE_OF_CONDUCT]]
@@ -24,6 +26,7 @@
 
 ## de
 
+- [[de-AI-AGENTS]]
 - [[de-ARCHITECTURE]]
 - [[de-BINARIES]]
 - [[de-CODE_OF_CONDUCT]]
@@ -35,6 +38,7 @@
 
 ## es
 
+- [[es-AI-AGENTS]]
 - [[es-ARCHITECTURE]]
 - [[es-BINARIES]]
 - [[es-CODE_OF_CONDUCT]]
@@ -46,6 +50,7 @@
 
 ## fa
 
+- [[fa-AI-AGENTS]]
 - [[fa-ARCHITECTURE]]
 - [[fa-BINARIES]]
 - [[fa-CODE_OF_CONDUCT]]
@@ -57,6 +62,7 @@
 
 ## fr
 
+- [[fr-AI-AGENTS]]
 - [[fr-ARCHITECTURE]]
 - [[fr-BINARIES]]
 - [[fr-CODE_OF_CONDUCT]]
@@ -68,6 +74,7 @@
 
 ## hi
 
+- [[hi-AI-AGENTS]]
 - [[hi-ARCHITECTURE]]
 - [[hi-BINARIES]]
 - [[hi-CODE_OF_CONDUCT]]
@@ -79,6 +86,7 @@
 
 ## id
 
+- [[id-AI-AGENTS]]
 - [[id-ARCHITECTURE]]
 - [[id-BINARIES]]
 - [[id-CODE_OF_CONDUCT]]
@@ -90,6 +98,7 @@
 
 ## it
 
+- [[it-AI-AGENTS]]
 - [[it-ARCHITECTURE]]
 - [[it-BINARIES]]
 - [[it-CODE_OF_CONDUCT]]
@@ -101,6 +110,7 @@
 
 ## ja
 
+- [[ja-AI-AGENTS]]
 - [[ja-ARCHITECTURE]]
 - [[ja-BINARIES]]
 - [[ja-CODE_OF_CONDUCT]]
@@ -112,6 +122,7 @@
 
 ## ko
 
+- [[ko-AI-AGENTS]]
 - [[ko-ARCHITECTURE]]
 - [[ko-BINARIES]]
 - [[ko-CODE_OF_CONDUCT]]
@@ -123,6 +134,7 @@
 
 ## nl
 
+- [[nl-AI-AGENTS]]
 - [[nl-ARCHITECTURE]]
 - [[nl-BINARIES]]
 - [[nl-CODE_OF_CONDUCT]]
@@ -134,6 +146,7 @@
 
 ## pl
 
+- [[pl-AI-AGENTS]]
 - [[pl-ARCHITECTURE]]
 - [[pl-BINARIES]]
 - [[pl-CODE_OF_CONDUCT]]
@@ -145,6 +158,7 @@
 
 ## pt
 
+- [[pt-AI-AGENTS]]
 - [[pt-ARCHITECTURE]]
 - [[pt-BINARIES]]
 - [[pt-CODE_OF_CONDUCT]]
@@ -156,6 +170,7 @@
 
 ## ru
 
+- [[ru-AI-AGENTS]]
 - [[ru-ARCHITECTURE]]
 - [[ru-BINARIES]]
 - [[ru-CODE_OF_CONDUCT]]
@@ -165,8 +180,12 @@
 - [[ru-SECURITY]]
 - [[ru-USER-GUIDE]]
 
+## screenshots
+
+
 ## sv
 
+- [[sv-AI-AGENTS]]
 - [[sv-ARCHITECTURE]]
 - [[sv-BINARIES]]
 - [[sv-CODE_OF_CONDUCT]]
@@ -178,6 +197,7 @@
 
 ## th
 
+- [[th-AI-AGENTS]]
 - [[th-ARCHITECTURE]]
 - [[th-BINARIES]]
 - [[th-CODE_OF_CONDUCT]]
@@ -189,6 +209,7 @@
 
 ## tr
 
+- [[tr-AI-AGENTS]]
 - [[tr-ARCHITECTURE]]
 - [[tr-BINARIES]]
 - [[tr-CODE_OF_CONDUCT]]
@@ -200,6 +221,7 @@
 
 ## uk
 
+- [[uk-AI-AGENTS]]
 - [[uk-ARCHITECTURE]]
 - [[uk-BINARIES]]
 - [[uk-CODE_OF_CONDUCT]]
@@ -211,6 +233,7 @@
 
 ## vi
 
+- [[vi-AI-AGENTS]]
 - [[vi-ARCHITECTURE]]
 - [[vi-BINARIES]]
 - [[vi-CODE_OF_CONDUCT]]
@@ -222,6 +245,7 @@
 
 ## zh
 
+- [[zh-AI-AGENTS]]
 - [[zh-ARCHITECTURE]]
 - [[zh-BINARIES]]
 - [[zh-CODE_OF_CONDUCT]]

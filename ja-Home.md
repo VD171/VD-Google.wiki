@@ -4,7 +4,7 @@
 
 # VD Google
 
-  VD GOOGLE: RCS、Google ウォレット、Play Integrity 認証を端末上で読み取る。
+  ======================================================================
 
 ## ドキュメント
 
@@ -16,6 +16,7 @@
 - [[貢献する|ja-CONTRIBUTING]]
 - [[行動規範|ja-CODE_OF_CONDUCT]]
 - [[セキュリティポリシー|ja-SECURITY]]
+- [[AI エージェント|ja-AI-AGENTS]]
 
 すべての言語: [[Languages]]
 

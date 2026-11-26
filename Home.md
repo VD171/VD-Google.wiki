@@ -4,7 +4,7 @@
 
 # VD Google
 
-  VD GOOGLE: RCS, Google Wallet and Play Integrity attestations, read on-device.
+  ======================================================================
 
 ## Documentation
 
@@ -16,6 +16,7 @@
 - [[Contributing|CONTRIBUTING]]
 - [[Code of conduct|CODE_OF_CONDUCT]]
 - [[Security policy|SECURITY]]
+- [[AI agents|AI-AGENTS]]
 
 All languages: [[Languages]]
 

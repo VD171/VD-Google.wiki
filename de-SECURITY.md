@@ -13,7 +13,7 @@ Bitte melde Sicherheitsprobleme **privat**, nicht in einem öffentlichen Issue:
 
 - E-Mail an **vd.priv8@pm.me**.
 - Beschreibe das Problem, die betroffene Version und wie man es reproduziert.
-- Wenn es um eine Datenoffenlegung geht, beschreibe die Problemklasse; du musst keinen funktionierenden
+- Wenn es um eine Datenoffenlegung geht, beschreibe die Problemklasse, du musst keinen funktionierenden
   Exploit anhängen.
 
 Du erhältst so schnell wie möglich eine Antwort. Bitte gib ein angemessenes Zeitfenster, um das
@@ -47,4 +47,4 @@ bevor du meldest.
 
 ---
 
-> _Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen; siehe [CONTRIBUTING.md](de-CONTRIBUTING)._
+> _Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen, siehe [CONTRIBUTING.md](de-CONTRIBUTING)._

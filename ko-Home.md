@@ -4,7 +4,7 @@
 
 # VD Google
 
-  VD GOOGLE: RCS, Google 월렛, Play Integrity 증명을 기기에서 읽기.
+  ======================================================================
 
 ## 문서
 
@@ -16,6 +16,7 @@
 - [[기여하기|ko-CONTRIBUTING]]
 - [[행동 강령|ko-CODE_OF_CONDUCT]]
 - [[보안 정책|ko-SECURITY]]
+- [[AI 에이전트|ko-AI-AGENTS]]
 
 모든 언어: [[Languages]]
 

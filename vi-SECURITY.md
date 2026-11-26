@@ -14,7 +14,7 @@ khai:
 
 - Gửi e-mail đến **vd.priv8@pm.me**.
 - Mô tả vấn đề, phiên bản bị ảnh hưởng, và cách tái hiện nó.
-- Nếu nó liên quan đến phơi bày dữ liệu, hãy mô tả loại vấn đề; bạn không cần đính kèm một mã
+- Nếu nó liên quan đến phơi bày dữ liệu, hãy mô tả loại vấn đề, bạn không cần đính kèm một mã
   khai thác hoạt động được.
 
 Bạn sẽ nhận được phản hồi sớm nhất có thể. Vui lòng cho một khoảng thời gian hợp lý để khắc
@@ -47,4 +47,4 @@ khi báo cáo.
 
 ---
 
-> _Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Chúng tôi hoan nghênh các chỉnh sửa và cải tiến; xem [CONTRIBUTING.md](vi-CONTRIBUTING)._
+> _Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Chúng tôi hoan nghênh các chỉnh sửa và cải tiến, xem [CONTRIBUTING.md](vi-CONTRIBUTING)._

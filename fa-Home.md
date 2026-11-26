@@ -4,7 +4,7 @@
 
 # VD Google
 
-  VD GOOGLE: خواندن RCS، Google Wallet و گواهی‌های Play Integrity روی دستگاه.
+  ======================================================================
 
 ## مستندات
 
@@ -16,6 +16,7 @@
 - [[مشارکت|fa-CONTRIBUTING]]
 - [[آیین‌نامهٔ رفتار|fa-CODE_OF_CONDUCT]]
 - [[سیاست امنیتی|fa-SECURITY]]
+- [[عامل‌های هوش مصنوعی|fa-AI-AGENTS]]
 
 همه زبان‌ها: [[Languages]]
 

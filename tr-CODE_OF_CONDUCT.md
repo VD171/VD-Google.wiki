@@ -6,7 +6,7 @@
 
 ## Taahhüdümüz
 
-Üyeler, katkıda bulunanlar ve bakımcılar olarak; yaş, beden ölçüsü, görünür veya görünmez
+Üyeler, katkıda bulunanlar ve bakımcılar olarak, yaş, beden ölçüsü, görünür veya görünmez
 engellilik, etnik köken, cinsiyet özellikleri, cinsiyet kimliği ve ifadesi, deneyim
 düzeyi, eğitim, sosyoekonomik durum, uyruk, kişisel görünüm, ırk, din veya cinsel kimlik
 ve yönelim ayrımı gözetmeksizin, herkes için VD Google topluluğuna katılımı tacizden arınmış
@@ -44,4 +44,4 @@ sürüm 2.1'den uyarlanmıştır.
 
 ---
 
-> _Bu belgeler Claude (Anthropic) ile oluşturulmuş olup VD171 tarafından yürütülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır; bkz. [CONTRIBUTING.md](tr-CONTRIBUTING)._
+> _Bu belgeler Claude (Anthropic) ile oluşturulmuş olup VD171 tarafından yürütülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır, bkz. [CONTRIBUTING.md](tr-CONTRIBUTING)._

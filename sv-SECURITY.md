@@ -13,7 +13,7 @@ Rapportera säkerhetsproblem **privat**, inte i ett offentligt issue:
 
 - E-posta **vd.priv8@pm.me**.
 - Beskriv problemet, den berörda versionen och hur man reproducerar det.
-- Om det gäller dataexponering, beskriv problemklassen; du behöver inte bifoga en
+- Om det gäller dataexponering, beskriv problemklassen, du behöver inte bifoga en
   fungerande exploit.
 
 Du får ett svar så snart som möjligt. Ge ett rimligt tidsfönster för att åtgärda problemet
@@ -47,4 +47,4 @@ rapporterar.
 
 ---
 
-> _Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar välkomnas; se [CONTRIBUTING.md](sv-CONTRIBUTING)._
+> _Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar välkomnas, se [CONTRIBUTING.md](sv-CONTRIBUTING)._

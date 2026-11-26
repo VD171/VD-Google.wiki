@@ -12,7 +12,7 @@ Harap laporkan masalah keamanan **secara pribadi**, bukan di issue publik:
 
 - Kirim e-mail ke **vd.priv8@pm.me**.
 - Jelaskan masalahnya, versi yang terdampak, dan cara mereproduksinya.
-- Jika menyangkut paparan data, jelaskan kelas masalahnya; Anda tidak perlu melampirkan eksploit yang berfungsi.
+- Jika menyangkut paparan data, jelaskan kelas masalahnya, Anda tidak perlu melampirkan eksploit yang berfungsi.
 
 Anda akan mendapat tanggapan secepat mungkin. Harap beri tenggang waktu yang wajar untuk memperbaiki masalah sebelum pengungkapan publik apa pun.
 
@@ -37,4 +37,4 @@ Hanya versi rilis terbaru yang didukung. Harap reproduksi pada build terbaru seb
 
 ---
 
-> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](id-CONTRIBUTING)._
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan, lihat [CONTRIBUTING.md](id-CONTRIBUTING)._

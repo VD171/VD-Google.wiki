@@ -13,7 +13,7 @@ Meld beveiligingsproblemen alsjeblieft **privaat**, niet in een openbare issue:
 
 - E-mail **vd.priv8@pm.me**.
 - Beschrijf het probleem, de getroffen versie, en hoe je het reproduceert.
-- Als het om gegevensblootstelling gaat, beschrijf de klasse van het probleem; je hoeft geen
+- Als het om gegevensblootstelling gaat, beschrijf de klasse van het probleem, je hoeft geen
   werkende exploit mee te sturen.
 
 Je krijgt zo snel mogelijk een reactie. Geef alsjeblieft een redelijk venster om het
@@ -47,4 +47,4 @@ nieuwste build voordat je meldt.
 
 ---
 
-> _Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom; zie [CONTRIBUTING.md](nl-CONTRIBUTING)._
+> _Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom, zie [CONTRIBUTING.md](nl-CONTRIBUTING)._

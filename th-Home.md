@@ -4,7 +4,7 @@
 
 # VD Google
 
-  VD GOOGLE: อ่าน RCS, Google Wallet และการรับรอง Play Integrity บนเครื่อง
+  ======================================================================
 
 ## เอกสารประกอบ
 
@@ -16,6 +16,7 @@
 - [[การร่วมพัฒนา|th-CONTRIBUTING]]
 - [[จรรยาบรรณ|th-CODE_OF_CONDUCT]]
 - [[นโยบายความปลอดภัย|th-SECURITY]]
+- [[เอเจนต์ AI|th-AI-AGENTS]]
 
 ทุกภาษา: [[Languages]]
 

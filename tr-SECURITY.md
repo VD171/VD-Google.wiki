@@ -14,7 +14,7 @@ bildirin:
 
 - **vd.priv8@pm.me** adresine e-posta gönderin.
 - Sorunu, etkilenen sürümü ve nasıl yeniden üretileceğini açıklayın.
-- Veri ifşasıyla ilgiliyse, sorunun sınıfını açıklayın; çalışan bir istismar (exploit)
+- Veri ifşasıyla ilgiliyse, sorunun sınıfını açıklayın, çalışan bir istismar (exploit)
   eklemeniz gerekmez.
 
 En kısa sürede bir yanıt alacaksınız. Lütfen herhangi bir kamuya açıklamadan önce sorunun
@@ -48,4 +48,4 @@ yeniden üretin.
 
 ---
 
-> _Bu belgeler Claude (Anthropic) ile oluşturulmuş olup VD171 tarafından yürütülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır; bkz. [CONTRIBUTING.md](tr-CONTRIBUTING)._
+> _Bu belgeler Claude (Anthropic) ile oluşturulmuş olup VD171 tarafından yürütülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır, bkz. [CONTRIBUTING.md](tr-CONTRIBUTING)._
