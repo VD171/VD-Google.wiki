@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD GOOGLE  ::  your Google services, read on-device
+   RCS, Google Wallet and Play Integrity attestations: local, no internet.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Google
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Google.4803837/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](hi-CONTRIBUTING) · [العربية](hi-CONTRIBUTING) · [Čeština](hi-CONTRIBUTING) · [Deutsch](hi-CONTRIBUTING) · [Español](hi-CONTRIBUTING) · [فارسی](hi-CONTRIBUTING) · [Français](hi-CONTRIBUTING) · हिन्दी · [Bahasa Indonesia](hi-CONTRIBUTING) · [Italiano](hi-CONTRIBUTING) · [日本語](hi-CONTRIBUTING) · [한국어](hi-CONTRIBUTING) · [Nederlands](hi-CONTRIBUTING) · [Polski](hi-CONTRIBUTING) · [Português](hi-CONTRIBUTING) · [Русский](hi-CONTRIBUTING) · [Svenska](hi-CONTRIBUTING) · [ไทย](hi-CONTRIBUTING) · [Türkçe](hi-CONTRIBUTING) · [Українська](hi-CONTRIBUTING) · [Tiếng Việt](hi-CONTRIBUTING) · [中文](hi-CONTRIBUTING)
+
+---
+
 # योगदान
 
 VD Google में आपकी रुचि के लिए धन्यवाद। योगदान का स्वागत है: अनुवाद, बग रिपोर्ट, दस्तावेज़ीकरण और कोड।

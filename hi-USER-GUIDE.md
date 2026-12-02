@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD GOOGLE  ::  your Google services, read on-device
+   RCS, Google Wallet and Play Integrity attestations: local, no internet.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Google
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Google.4803837/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](hi-USER-GUIDE) · [العربية](hi-USER-GUIDE) · [Čeština](hi-USER-GUIDE) · [Deutsch](hi-USER-GUIDE) · [Español](hi-USER-GUIDE) · [فارسی](hi-USER-GUIDE) · [Français](hi-USER-GUIDE) · हिन्दी · [Bahasa Indonesia](hi-USER-GUIDE) · [Italiano](hi-USER-GUIDE) · [日本語](hi-USER-GUIDE) · [한국어](hi-USER-GUIDE) · [Nederlands](hi-USER-GUIDE) · [Polski](hi-USER-GUIDE) · [Português](hi-USER-GUIDE) · [Русский](hi-USER-GUIDE) · [Svenska](hi-USER-GUIDE) · [ไทย](hi-USER-GUIDE) · [Türkçe](hi-USER-GUIDE) · [Українська](hi-USER-GUIDE) · [Tiếng Việt](hi-USER-GUIDE) · [中文](hi-USER-GUIDE)
+
+---
+
 # VD Google यूज़र गाइड
 
 VD Google का एक मित्रवत, संपूर्ण परिचय: यह क्या दिखाता है, हर लाइन का क्या मतलब है, और अपने डिवाइस को ईमानदारी से कैसे पढ़ें। VD Google RCS, Google Wallet और उन Play Integrity अटेस्टेशन की स्थिति पढ़ता है जिन्हें ऐप अनुरोध करते हैं, और हर चीज़ को सरल शब्दों में समझाता है। यह कभी इंटरनेट को नहीं छूता, और जब तक आप न कहें यह कभी कुछ नहीं बदलता।

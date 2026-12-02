@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD GOOGLE  ::  your Google services, read on-device
+   RCS, Google Wallet and Play Integrity attestations: local, no internet.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Google
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Google.4803837/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](hi-FILE-STRUCTURE) · [العربية](hi-FILE-STRUCTURE) · [Čeština](hi-FILE-STRUCTURE) · [Deutsch](hi-FILE-STRUCTURE) · [Español](hi-FILE-STRUCTURE) · [فارسی](hi-FILE-STRUCTURE) · [Français](hi-FILE-STRUCTURE) · हिन्दी · [Bahasa Indonesia](hi-FILE-STRUCTURE) · [Italiano](hi-FILE-STRUCTURE) · [日本語](hi-FILE-STRUCTURE) · [한국어](hi-FILE-STRUCTURE) · [Nederlands](hi-FILE-STRUCTURE) · [Polski](hi-FILE-STRUCTURE) · [Português](hi-FILE-STRUCTURE) · [Русский](hi-FILE-STRUCTURE) · [Svenska](hi-FILE-STRUCTURE) · [ไทย](hi-FILE-STRUCTURE) · [Türkçe](hi-FILE-STRUCTURE) · [Українська](hi-FILE-STRUCTURE) · [Tiếng Việt](hi-FILE-STRUCTURE) · [中文](hi-FILE-STRUCTURE)
+
+---
+
 # फ़ाइल संरचना
 
 VD Google रिपॉज़िटरी कैसे व्यवस्थित है, ताकि आप सोर्स में अपना रास्ता ढूँढ़ सकें।

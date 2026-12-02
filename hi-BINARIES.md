@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD GOOGLE  ::  your Google services, read on-device
+   RCS, Google Wallet and Play Integrity attestations: local, no internet.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Google
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Google.4803837/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](hi-BINARIES) · [العربية](hi-BINARIES) · [Čeština](hi-BINARIES) · [Deutsch](hi-BINARIES) · [Español](hi-BINARIES) · [فارسی](hi-BINARIES) · [Français](hi-BINARIES) · हिन्दी · [Bahasa Indonesia](hi-BINARIES) · [Italiano](hi-BINARIES) · [日本語](hi-BINARIES) · [한국어](hi-BINARIES) · [Nederlands](hi-BINARIES) · [Polski](hi-BINARIES) · [Português](hi-BINARIES) · [Русский](hi-BINARIES) · [Svenska](hi-BINARIES) · [ไทย](hi-BINARIES) · [Türkçe](hi-BINARIES) · [Українська](hi-BINARIES) · [Tiếng Việt](hi-BINARIES) · [中文](hi-BINARIES)
+
+---
+
 # बंडल की गई बाइनरीज़: उत्पत्ति और ऑडिटिंग
 
 VD Google वादा करता है कि इसके भीतर कुछ भी अपारदर्शी नहीं भेजा जाता। यह root के रूप में चलता है और आपकी सबसे निजी स्थिति पढ़ता है, इसलिए आपको ठीक-ठीक देख पाना चाहिए कि यह क्या साथ लेकर चलता है। यह पृष्ठ उस एकमात्र नेटिव टूल को सूचीबद्ध करता है जिसे ऐप और मॉड्यूल बंडल करते हैं, वह कहाँ से आता है, और उसे कैसे सत्यापित करें।

@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD GOOGLE  ::  your Google services, read on-device
+   RCS, Google Wallet and Play Integrity attestations: local, no internet.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Google
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Google.4803837/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](id-USER-GUIDE) · [العربية](id-USER-GUIDE) · [Čeština](id-USER-GUIDE) · [Deutsch](id-USER-GUIDE) · [Español](id-USER-GUIDE) · [فارسی](id-USER-GUIDE) · [Français](id-USER-GUIDE) · [हिन्दी](id-USER-GUIDE) · Bahasa Indonesia · [Italiano](id-USER-GUIDE) · [日本語](id-USER-GUIDE) · [한국어](id-USER-GUIDE) · [Nederlands](id-USER-GUIDE) · [Polski](id-USER-GUIDE) · [Português](id-USER-GUIDE) · [Русский](id-USER-GUIDE) · [Svenska](id-USER-GUIDE) · [ไทย](id-USER-GUIDE) · [Türkçe](id-USER-GUIDE) · [Українська](id-USER-GUIDE) · [Tiếng Việt](id-USER-GUIDE) · [中文](id-USER-GUIDE)
+
+---
+
 # Panduan pengguna VD Google
 
 Penjelasan yang ramah dan lengkap tentang VD Google: apa yang ditampilkannya, arti setiap baris, dan cara membaca perangkat Anda secara jujur. VD Google membaca status RCS, Google Wallet, dan atestasi Play Integrity yang diminta oleh aplikasi, serta menjelaskan setiap item dengan kata-kata sederhana. Ia tidak pernah menyentuh internet, dan tidak pernah mengubah apa pun kecuali Anda meminta.

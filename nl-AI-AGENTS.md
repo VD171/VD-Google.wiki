@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD GOOGLE  ::  your Google services, read on-device
+   RCS, Google Wallet and Play Integrity attestations: local, no internet.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Google
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Google.4803837/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](nl-AI-AGENTS) · [العربية](nl-AI-AGENTS) · [Čeština](nl-AI-AGENTS) · [Deutsch](nl-AI-AGENTS) · [Español](nl-AI-AGENTS) · [فارسی](nl-AI-AGENTS) · [Français](nl-AI-AGENTS) · [हिन्दी](nl-AI-AGENTS) · [Bahasa Indonesia](nl-AI-AGENTS) · [Italiano](nl-AI-AGENTS) · [日本語](nl-AI-AGENTS) · [한국어](nl-AI-AGENTS) · Nederlands · [Polski](nl-AI-AGENTS) · [Português](nl-AI-AGENTS) · [Русский](nl-AI-AGENTS) · [Svenska](nl-AI-AGENTS) · [ไทย](nl-AI-AGENTS) · [Türkçe](nl-AI-AGENTS) · [Українська](nl-AI-AGENTS) · [Tiếng Việt](nl-AI-AGENTS) · [中文](nl-AI-AGENTS)
+
+---
+
 # AI-agents
 
 VD Google maakt van Googles eigen registraties op het apparaat iets dat een **AI-agent in één stap kan lezen**. In plaats van meerdere Google-apps en databases te openen en naar hun betekenis te raden, leest een agent één gestructureerde **export** en weet precies wat het apparaat meldt over RCS, Google Wallet en Play Integrity.

@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD GOOGLE  ::  your Google services, read on-device
+   RCS, Google Wallet and Play Integrity attestations: local, no internet.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Google
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Google.4803837/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ja-USER-GUIDE) · [العربية](ja-USER-GUIDE) · [Čeština](ja-USER-GUIDE) · [Deutsch](ja-USER-GUIDE) · [Español](ja-USER-GUIDE) · [فارسی](ja-USER-GUIDE) · [Français](ja-USER-GUIDE) · [हिन्दी](ja-USER-GUIDE) · [Bahasa Indonesia](ja-USER-GUIDE) · [Italiano](ja-USER-GUIDE) · 日本語 · [한국어](ja-USER-GUIDE) · [Nederlands](ja-USER-GUIDE) · [Polski](ja-USER-GUIDE) · [Português](ja-USER-GUIDE) · [Русский](ja-USER-GUIDE) · [Svenska](ja-USER-GUIDE) · [ไทย](ja-USER-GUIDE) · [Türkçe](ja-USER-GUIDE) · [Українська](ja-USER-GUIDE) · [Tiếng Việt](ja-USER-GUIDE) · [中文](ja-USER-GUIDE)
+
+---
+
 # VD Google ユーザーガイド
 
 VD Google の親しみやすく完全な手引き: 何を表示するか、各行が何を意味するか、そしてあなたの

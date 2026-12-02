@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD GOOGLE  ::  your Google services, read on-device
+   RCS, Google Wallet and Play Integrity attestations: local, no internet.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Google
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Google.4803837/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](id-ARCHITECTURE) · [العربية](id-ARCHITECTURE) · [Čeština](id-ARCHITECTURE) · [Deutsch](id-ARCHITECTURE) · [Español](id-ARCHITECTURE) · [فارسی](id-ARCHITECTURE) · [Français](id-ARCHITECTURE) · [हिन्दी](id-ARCHITECTURE) · Bahasa Indonesia · [Italiano](id-ARCHITECTURE) · [日本語](id-ARCHITECTURE) · [한국어](id-ARCHITECTURE) · [Nederlands](id-ARCHITECTURE) · [Polski](id-ARCHITECTURE) · [Português](id-ARCHITECTURE) · [Русский](id-ARCHITECTURE) · [Svenska](id-ARCHITECTURE) · [ไทย](id-ARCHITECTURE) · [Türkçe](id-ARCHITECTURE) · [Українська](id-ARCHITECTURE) · [Tiếng Việt](id-ARCHITECTURE) · [中文](id-ARCHITECTURE)
+
+---
+
 # Arsitektur
 
 Bagaimana VD Google dibangun dan mengapa. Halaman ini menjelaskan desain dan prinsipnya. Halaman ini tidak mencantumkan berkas, tabel, atau kueri persis yang digunakan setiap pembaca: itu hanya tersimpan di dalam sumber, memang disengaja, agar aplikasi dan dokumentasi tidak pernah melenceng menjadi panduan praktis bagi seseorang yang ingin memalsukan nilai-nilai yang sama.

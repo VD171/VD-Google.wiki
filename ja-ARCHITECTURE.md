@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD GOOGLE  ::  your Google services, read on-device
+   RCS, Google Wallet and Play Integrity attestations: local, no internet.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Google
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Google.4803837/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ja-ARCHITECTURE) · [العربية](ja-ARCHITECTURE) · [Čeština](ja-ARCHITECTURE) · [Deutsch](ja-ARCHITECTURE) · [Español](ja-ARCHITECTURE) · [فارسی](ja-ARCHITECTURE) · [Français](ja-ARCHITECTURE) · [हिन्दी](ja-ARCHITECTURE) · [Bahasa Indonesia](ja-ARCHITECTURE) · [Italiano](ja-ARCHITECTURE) · 日本語 · [한국어](ja-ARCHITECTURE) · [Nederlands](ja-ARCHITECTURE) · [Polski](ja-ARCHITECTURE) · [Português](ja-ARCHITECTURE) · [Русский](ja-ARCHITECTURE) · [Svenska](ja-ARCHITECTURE) · [ไทย](ja-ARCHITECTURE) · [Türkçe](ja-ARCHITECTURE) · [Українська](ja-ARCHITECTURE) · [Tiếng Việt](ja-ARCHITECTURE) · [中文](ja-ARCHITECTURE)
+
+---
+
 # アーキテクチャ
 
 VD Google がどのように作られ、なぜそうなっているか。このページでは設計と原則を説明します。

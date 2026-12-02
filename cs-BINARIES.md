@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD GOOGLE  ::  your Google services, read on-device
+   RCS, Google Wallet and Play Integrity attestations: local, no internet.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Google
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Google.4803837/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](cs-BINARIES) · [العربية](cs-BINARIES) · Čeština · [Deutsch](cs-BINARIES) · [Español](cs-BINARIES) · [فارسی](cs-BINARIES) · [Français](cs-BINARIES) · [हिन्दी](cs-BINARIES) · [Bahasa Indonesia](cs-BINARIES) · [Italiano](cs-BINARIES) · [日本語](cs-BINARIES) · [한국어](cs-BINARIES) · [Nederlands](cs-BINARIES) · [Polski](cs-BINARIES) · [Português](cs-BINARIES) · [Русский](cs-BINARIES) · [Svenska](cs-BINARIES) · [ไทย](cs-BINARIES) · [Türkçe](cs-BINARIES) · [Українська](cs-BINARIES) · [Tiếng Việt](cs-BINARIES) · [中文](cs-BINARIES)
+
+---
+
 # Přibalené binárky: původ a auditovatelnost
 
 VD Google slibuje, že uvnitř se nedodává nic neprůhledného. Běží jako root a čte váš

@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD GOOGLE  ::  your Google services, read on-device
+   RCS, Google Wallet and Play Integrity attestations: local, no internet.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Google
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Google.4803837/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](id-CODE_OF_CONDUCT) · [العربية](id-CODE_OF_CONDUCT) · [Čeština](id-CODE_OF_CONDUCT) · [Deutsch](id-CODE_OF_CONDUCT) · [Español](id-CODE_OF_CONDUCT) · [فارسی](id-CODE_OF_CONDUCT) · [Français](id-CODE_OF_CONDUCT) · [हिन्दी](id-CODE_OF_CONDUCT) · Bahasa Indonesia · [Italiano](id-CODE_OF_CONDUCT) · [日本語](id-CODE_OF_CONDUCT) · [한국어](id-CODE_OF_CONDUCT) · [Nederlands](id-CODE_OF_CONDUCT) · [Polski](id-CODE_OF_CONDUCT) · [Português](id-CODE_OF_CONDUCT) · [Русский](id-CODE_OF_CONDUCT) · [Svenska](id-CODE_OF_CONDUCT) · [ไทย](id-CODE_OF_CONDUCT) · [Türkçe](id-CODE_OF_CONDUCT) · [Українська](id-CODE_OF_CONDUCT) · [Tiếng Việt](id-CODE_OF_CONDUCT) · [中文](id-CODE_OF_CONDUCT)
+
+---
+
 # Kode etik
 
 ## Ikrar kami

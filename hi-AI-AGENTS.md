@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD GOOGLE  ::  your Google services, read on-device
+   RCS, Google Wallet and Play Integrity attestations: local, no internet.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Google
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Google.4803837/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](hi-AI-AGENTS) · [العربية](hi-AI-AGENTS) · [Čeština](hi-AI-AGENTS) · [Deutsch](hi-AI-AGENTS) · [Español](hi-AI-AGENTS) · [فارسی](hi-AI-AGENTS) · [Français](hi-AI-AGENTS) · हिन्दी · [Bahasa Indonesia](hi-AI-AGENTS) · [Italiano](hi-AI-AGENTS) · [日本語](hi-AI-AGENTS) · [한국어](hi-AI-AGENTS) · [Nederlands](hi-AI-AGENTS) · [Polski](hi-AI-AGENTS) · [Português](hi-AI-AGENTS) · [Русский](hi-AI-AGENTS) · [Svenska](hi-AI-AGENTS) · [ไทย](hi-AI-AGENTS) · [Türkçe](hi-AI-AGENTS) · [Українська](hi-AI-AGENTS) · [Tiếng Việt](hi-AI-AGENTS) · [中文](hi-AI-AGENTS)
+
+---
+
 # AI एजेंट
 
 VD Google, Google के अपने ही डिवाइस-स्तरीय रिकॉर्ड को ऐसी चीज़ में बदल देता है जिसे **एक AI एजेंट एक ही चरण में पढ़ सकता है**। कई Google ऐप और डेटाबेस खोलकर उनके अर्थ का अनुमान लगाने के बजाय, एजेंट एक अकेला संरचित **निर्यात** पढ़ता है और ठीक-ठीक जान लेता है कि डिवाइस RCS, Google Wallet और Play Integrity के बारे में क्या रिपोर्ट करता है।

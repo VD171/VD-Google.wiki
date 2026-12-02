@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD GOOGLE  ::  your Google services, read on-device
+   RCS, Google Wallet and Play Integrity attestations: local, no internet.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Google
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Google.4803837/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](pt-PRIVACY) · [العربية](pt-PRIVACY) · [Čeština](pt-PRIVACY) · [Deutsch](pt-PRIVACY) · [Español](pt-PRIVACY) · [فارسی](pt-PRIVACY) · [Français](pt-PRIVACY) · [हिन्दी](pt-PRIVACY) · [Bahasa Indonesia](pt-PRIVACY) · [Italiano](pt-PRIVACY) · [日本語](pt-PRIVACY) · [한국어](pt-PRIVACY) · [Nederlands](pt-PRIVACY) · [Polski](pt-PRIVACY) · Português · [Русский](pt-PRIVACY) · [Svenska](pt-PRIVACY) · [ไทย](pt-PRIVACY) · [Türkçe](pt-PRIVACY) · [Українська](pt-PRIVACY) · [Tiếng Việt](pt-PRIVACY) · [中文](pt-PRIVACY)
+
+---
+
 # Privacidade
 
 Privacidade não é um recurso do VD Google: é todo o seu propósito. Esta página declara
