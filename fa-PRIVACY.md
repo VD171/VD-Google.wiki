@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](fa-PRIVACY) · [العربية](fa-PRIVACY) · [Čeština](fa-PRIVACY) · [Deutsch](fa-PRIVACY) · [Español](fa-PRIVACY) · فارسی · [Français](fa-PRIVACY) · [हिन्दी](fa-PRIVACY) · [Bahasa Indonesia](fa-PRIVACY) · [Italiano](fa-PRIVACY) · [日本語](fa-PRIVACY) · [한국어](fa-PRIVACY) · [Nederlands](fa-PRIVACY) · [Polski](fa-PRIVACY) · [Português](fa-PRIVACY) · [Русский](fa-PRIVACY) · [Svenska](fa-PRIVACY) · [ไทย](fa-PRIVACY) · [Türkçe](fa-PRIVACY) · [Українська](fa-PRIVACY) · [Tiếng Việt](fa-PRIVACY) · [中文](fa-PRIVACY)
-
----
 
 # حریم خصوصی
 

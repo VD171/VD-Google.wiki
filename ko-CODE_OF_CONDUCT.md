@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ko-CODE_OF_CONDUCT) · [العربية](ko-CODE_OF_CONDUCT) · [Čeština](ko-CODE_OF_CONDUCT) · [Deutsch](ko-CODE_OF_CONDUCT) · [Español](ko-CODE_OF_CONDUCT) · [فارسی](ko-CODE_OF_CONDUCT) · [Français](ko-CODE_OF_CONDUCT) · [हिन्दी](ko-CODE_OF_CONDUCT) · [Bahasa Indonesia](ko-CODE_OF_CONDUCT) · [Italiano](ko-CODE_OF_CONDUCT) · [日本語](ko-CODE_OF_CONDUCT) · 한국어 · [Nederlands](ko-CODE_OF_CONDUCT) · [Polski](ko-CODE_OF_CONDUCT) · [Português](ko-CODE_OF_CONDUCT) · [Русский](ko-CODE_OF_CONDUCT) · [Svenska](ko-CODE_OF_CONDUCT) · [ไทย](ko-CODE_OF_CONDUCT) · [Türkçe](ko-CODE_OF_CONDUCT) · [Українська](ko-CODE_OF_CONDUCT) · [Tiếng Việt](ko-CODE_OF_CONDUCT) · [中文](ko-CODE_OF_CONDUCT)
-
----
 
 # 행동 강령
 
@@ -59,7 +56,7 @@
 ## 시행
 
 학대적이거나, 괴롭히거나, 그 밖에 용납할 수 없는 행동 사례는 관리자에게
-**vd.priv8@pm.me**로 신고할 수 있습니다. 모든 신고는 신속하고 공정하게 검토 및 조사됩니다.
+[SECURITY.md](ko-SECURITY)의 연락처로 신고할 수 있습니다. 모든 신고는 신속하고 공정하게 검토 및 조사됩니다.
 관리자는 사건 신고자의 사생활과 안전을 존중할 의무가 있습니다.
 
 ## 출처

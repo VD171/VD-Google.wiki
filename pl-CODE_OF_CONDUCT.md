@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](pl-CODE_OF_CONDUCT) · [العربية](pl-CODE_OF_CONDUCT) · [Čeština](pl-CODE_OF_CONDUCT) · [Deutsch](pl-CODE_OF_CONDUCT) · [Español](pl-CODE_OF_CONDUCT) · [فارسی](pl-CODE_OF_CONDUCT) · [Français](pl-CODE_OF_CONDUCT) · [हिन्दी](pl-CODE_OF_CONDUCT) · [Bahasa Indonesia](pl-CODE_OF_CONDUCT) · [Italiano](pl-CODE_OF_CONDUCT) · [日本語](pl-CODE_OF_CONDUCT) · [한국어](pl-CODE_OF_CONDUCT) · [Nederlands](pl-CODE_OF_CONDUCT) · Polski · [Português](pl-CODE_OF_CONDUCT) · [Русский](pl-CODE_OF_CONDUCT) · [Svenska](pl-CODE_OF_CONDUCT) · [ไทย](pl-CODE_OF_CONDUCT) · [Türkçe](pl-CODE_OF_CONDUCT) · [Українська](pl-CODE_OF_CONDUCT) · [Tiếng Việt](pl-CODE_OF_CONDUCT) · [中文](pl-CODE_OF_CONDUCT)
-
----
 
 # Kodeks postępowania
 
@@ -62,7 +59,7 @@ Przykłady zachowań niedopuszczalnych:
 ## Egzekwowanie
 
 Przypadki obraźliwego, nękającego lub w inny sposób niedopuszczalnego zachowania można
-zgłaszać opiekunowi pod adresem **vd.priv8@pm.me**. Wszystkie skargi zostaną rozpatrzone i
+zgłaszać opiekunowi (zob. [SECURITY.md](pl-SECURITY) w sprawie kontaktu). Wszystkie skargi zostaną rozpatrzone i
 zbadane szybko i uczciwie. Opiekun jest zobowiązany do poszanowania prywatności i
 bezpieczeństwa osoby zgłaszającej dowolny incydent.
 

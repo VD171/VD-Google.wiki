@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** English · [العربية](PRIVACY) · [Čeština](PRIVACY) · [Deutsch](PRIVACY) · [Español](PRIVACY) · [فارسی](PRIVACY) · [Français](PRIVACY) · [हिन्दी](PRIVACY) · [Bahasa Indonesia](PRIVACY) · [Italiano](PRIVACY) · [日本語](PRIVACY) · [한국어](PRIVACY) · [Nederlands](PRIVACY) · [Polski](PRIVACY) · [Português](PRIVACY) · [Русский](PRIVACY) · [Svenska](PRIVACY) · [ไทย](PRIVACY) · [Türkçe](PRIVACY) · [Українська](PRIVACY) · [Tiếng Việt](PRIVACY) · [中文](PRIVACY)
-
----
 
 # Privacy
 

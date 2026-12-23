@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ru-CODE_OF_CONDUCT) · [العربية](ru-CODE_OF_CONDUCT) · [Čeština](ru-CODE_OF_CONDUCT) · [Deutsch](ru-CODE_OF_CONDUCT) · [Español](ru-CODE_OF_CONDUCT) · [فارسی](ru-CODE_OF_CONDUCT) · [Français](ru-CODE_OF_CONDUCT) · [हिन्दी](ru-CODE_OF_CONDUCT) · [Bahasa Indonesia](ru-CODE_OF_CONDUCT) · [Italiano](ru-CODE_OF_CONDUCT) · [日本語](ru-CODE_OF_CONDUCT) · [한국어](ru-CODE_OF_CONDUCT) · [Nederlands](ru-CODE_OF_CONDUCT) · [Polski](ru-CODE_OF_CONDUCT) · [Português](ru-CODE_OF_CONDUCT) · Русский · [Svenska](ru-CODE_OF_CONDUCT) · [ไทย](ru-CODE_OF_CONDUCT) · [Türkçe](ru-CODE_OF_CONDUCT) · [Українська](ru-CODE_OF_CONDUCT) · [Tiếng Việt](ru-CODE_OF_CONDUCT) · [中文](ru-CODE_OF_CONDUCT)
-
----
 
 # Кодекс поведения
 
@@ -62,7 +59,7 @@ VD Google свободным от притеснений опытом для к�
 ## Обеспечение соблюдения
 
 О случаях оскорбительного, притесняющего или иным образом недопустимого поведения можно
-сообщить сопровождающему по адресу **vd.priv8@pm.me**. Все жалобы будут рассмотрены и
+сообщить сопровождающему (см. [SECURITY.md](ru-SECURITY) для связи). Все жалобы будут рассмотрены и
 расследованы оперативно и справедливо. Сопровождающий обязан уважать приватность и
 безопасность лица, сообщившего о любом инциденте.
 

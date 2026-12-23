@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](cs-PRIVACY) · [العربية](cs-PRIVACY) · Čeština · [Deutsch](cs-PRIVACY) · [Español](cs-PRIVACY) · [فارسی](cs-PRIVACY) · [Français](cs-PRIVACY) · [हिन्दी](cs-PRIVACY) · [Bahasa Indonesia](cs-PRIVACY) · [Italiano](cs-PRIVACY) · [日本語](cs-PRIVACY) · [한국어](cs-PRIVACY) · [Nederlands](cs-PRIVACY) · [Polski](cs-PRIVACY) · [Português](cs-PRIVACY) · [Русский](cs-PRIVACY) · [Svenska](cs-PRIVACY) · [ไทย](cs-PRIVACY) · [Türkçe](cs-PRIVACY) · [Українська](cs-PRIVACY) · [Tiếng Việt](cs-PRIVACY) · [中文](cs-PRIVACY)
-
----
 
 # Soukromí
 

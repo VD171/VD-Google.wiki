@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](fr-PRIVACY) · [العربية](fr-PRIVACY) · [Čeština](fr-PRIVACY) · [Deutsch](fr-PRIVACY) · [Español](fr-PRIVACY) · [فارسی](fr-PRIVACY) · Français · [हिन्दी](fr-PRIVACY) · [Bahasa Indonesia](fr-PRIVACY) · [Italiano](fr-PRIVACY) · [日本語](fr-PRIVACY) · [한국어](fr-PRIVACY) · [Nederlands](fr-PRIVACY) · [Polski](fr-PRIVACY) · [Português](fr-PRIVACY) · [Русский](fr-PRIVACY) · [Svenska](fr-PRIVACY) · [ไทย](fr-PRIVACY) · [Türkçe](fr-PRIVACY) · [Українська](fr-PRIVACY) · [Tiếng Việt](fr-PRIVACY) · [中文](fr-PRIVACY)
-
----
 
 # Confidentialité
 

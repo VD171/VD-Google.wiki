@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](id-USER-GUIDE) · [العربية](id-USER-GUIDE) · [Čeština](id-USER-GUIDE) · [Deutsch](id-USER-GUIDE) · [Español](id-USER-GUIDE) · [فارسی](id-USER-GUIDE) · [Français](id-USER-GUIDE) · [हिन्दी](id-USER-GUIDE) · Bahasa Indonesia · [Italiano](id-USER-GUIDE) · [日本語](id-USER-GUIDE) · [한국어](id-USER-GUIDE) · [Nederlands](id-USER-GUIDE) · [Polski](id-USER-GUIDE) · [Português](id-USER-GUIDE) · [Русский](id-USER-GUIDE) · [Svenska](id-USER-GUIDE) · [ไทย](id-USER-GUIDE) · [Türkçe](id-USER-GUIDE) · [Українська](id-USER-GUIDE) · [Tiếng Việt](id-USER-GUIDE) · [中文](id-USER-GUIDE)
-
----
 
 # Panduan pengguna VD Google
 

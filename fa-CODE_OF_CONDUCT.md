@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](fa-CODE_OF_CONDUCT) · [العربية](fa-CODE_OF_CONDUCT) · [Čeština](fa-CODE_OF_CONDUCT) · [Deutsch](fa-CODE_OF_CONDUCT) · [Español](fa-CODE_OF_CONDUCT) · فارسی · [Français](fa-CODE_OF_CONDUCT) · [हिन्दी](fa-CODE_OF_CONDUCT) · [Bahasa Indonesia](fa-CODE_OF_CONDUCT) · [Italiano](fa-CODE_OF_CONDUCT) · [日本語](fa-CODE_OF_CONDUCT) · [한국어](fa-CODE_OF_CONDUCT) · [Nederlands](fa-CODE_OF_CONDUCT) · [Polski](fa-CODE_OF_CONDUCT) · [Português](fa-CODE_OF_CONDUCT) · [Русский](fa-CODE_OF_CONDUCT) · [Svenska](fa-CODE_OF_CONDUCT) · [ไทย](fa-CODE_OF_CONDUCT) · [Türkçe](fa-CODE_OF_CONDUCT) · [Українська](fa-CODE_OF_CONDUCT) · [Tiếng Việt](fa-CODE_OF_CONDUCT) · [中文](fa-CODE_OF_CONDUCT)
-
----
 
 # آیین‌نامهٔ رفتار
 
@@ -55,7 +52,7 @@
 
 ## اجرا
 
-موارد رفتار توهین‌آمیز، آزاردهنده یا به‌هر صورت غیرقابل‌قبول را می‌توان به نگهدارنده در نشانی **vd.priv8@pm.me** گزارش داد. همهٔ شکایت‌ها به‌سرعت و منصفانه بررسی و رسیدگی خواهند شد. نگهدارنده موظف است حریم خصوصی و امنیت گزارش‌دهندهٔ هر رویداد را محترم بشمارد.
+موارد رفتار توهین‌آمیز، آزاردهنده یا به‌هر صورت غیرقابل‌قبول را می‌توان به نگهدارنده (برای تماس به [SECURITY.md](fa-SECURITY) مراجعه کنید) گزارش داد. همهٔ شکایت‌ها به‌سرعت و منصفانه بررسی و رسیدگی خواهند شد. نگهدارنده موظف است حریم خصوصی و امنیت گزارش‌دهندهٔ هر رویداد را محترم بشمارد.
 
 ## انتساب
 

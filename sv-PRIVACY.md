@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](sv-PRIVACY) · [العربية](sv-PRIVACY) · [Čeština](sv-PRIVACY) · [Deutsch](sv-PRIVACY) · [Español](sv-PRIVACY) · [فارسی](sv-PRIVACY) · [Français](sv-PRIVACY) · [हिन्दी](sv-PRIVACY) · [Bahasa Indonesia](sv-PRIVACY) · [Italiano](sv-PRIVACY) · [日本語](sv-PRIVACY) · [한국어](sv-PRIVACY) · [Nederlands](sv-PRIVACY) · [Polski](sv-PRIVACY) · [Português](sv-PRIVACY) · [Русский](sv-PRIVACY) · Svenska · [ไทย](sv-PRIVACY) · [Türkçe](sv-PRIVACY) · [Українська](sv-PRIVACY) · [Tiếng Việt](sv-PRIVACY) · [中文](sv-PRIVACY)
-
----
 
 # Integritet
 

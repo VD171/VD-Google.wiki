@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](uk-CODE_OF_CONDUCT) · [العربية](uk-CODE_OF_CONDUCT) · [Čeština](uk-CODE_OF_CONDUCT) · [Deutsch](uk-CODE_OF_CONDUCT) · [Español](uk-CODE_OF_CONDUCT) · [فارسی](uk-CODE_OF_CONDUCT) · [Français](uk-CODE_OF_CONDUCT) · [हिन्दी](uk-CODE_OF_CONDUCT) · [Bahasa Indonesia](uk-CODE_OF_CONDUCT) · [Italiano](uk-CODE_OF_CONDUCT) · [日本語](uk-CODE_OF_CONDUCT) · [한국어](uk-CODE_OF_CONDUCT) · [Nederlands](uk-CODE_OF_CONDUCT) · [Polski](uk-CODE_OF_CONDUCT) · [Português](uk-CODE_OF_CONDUCT) · [Русский](uk-CODE_OF_CONDUCT) · [Svenska](uk-CODE_OF_CONDUCT) · [ไทย](uk-CODE_OF_CONDUCT) · [Türkçe](uk-CODE_OF_CONDUCT) · Українська · [Tiếng Việt](uk-CODE_OF_CONDUCT) · [中文](uk-CODE_OF_CONDUCT)
-
----
 
 # Кодекс поведінки
 
@@ -61,7 +58,7 @@
 ## Забезпечення
 
 Про випадки образливої, переслідувальної чи іншим чином неприйнятної поведінки можна повідомити
-супровіднику за адресою **vd.priv8@pm.me**. Усі скарги будуть розглянуті та розслідувані
+супровіднику (див. [SECURITY.md](uk-SECURITY) для зв'язку). Усі скарги будуть розглянуті та розслідувані
 оперативно і справедливо. Супровідник зобов'язаний поважати приватність і безпеку
 особи, яка повідомляє про будь-який інцидент.
 

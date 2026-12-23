@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](tr-PRIVACY) · [العربية](tr-PRIVACY) · [Čeština](tr-PRIVACY) · [Deutsch](tr-PRIVACY) · [Español](tr-PRIVACY) · [فارسی](tr-PRIVACY) · [Français](tr-PRIVACY) · [हिन्दी](tr-PRIVACY) · [Bahasa Indonesia](tr-PRIVACY) · [Italiano](tr-PRIVACY) · [日本語](tr-PRIVACY) · [한국어](tr-PRIVACY) · [Nederlands](tr-PRIVACY) · [Polski](tr-PRIVACY) · [Português](tr-PRIVACY) · [Русский](tr-PRIVACY) · [Svenska](tr-PRIVACY) · [ไทย](tr-PRIVACY) · Türkçe · [Українська](tr-PRIVACY) · [Tiếng Việt](tr-PRIVACY) · [中文](tr-PRIVACY)
-
----
 
 # Gizlilik
 

@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](de-CODE_OF_CONDUCT) · [العربية](de-CODE_OF_CONDUCT) · [Čeština](de-CODE_OF_CONDUCT) · Deutsch · [Español](de-CODE_OF_CONDUCT) · [فارسی](de-CODE_OF_CONDUCT) · [Français](de-CODE_OF_CONDUCT) · [हिन्दी](de-CODE_OF_CONDUCT) · [Bahasa Indonesia](de-CODE_OF_CONDUCT) · [Italiano](de-CODE_OF_CONDUCT) · [日本語](de-CODE_OF_CONDUCT) · [한국어](de-CODE_OF_CONDUCT) · [Nederlands](de-CODE_OF_CONDUCT) · [Polski](de-CODE_OF_CONDUCT) · [Português](de-CODE_OF_CONDUCT) · [Русский](de-CODE_OF_CONDUCT) · [Svenska](de-CODE_OF_CONDUCT) · [ไทย](de-CODE_OF_CONDUCT) · [Türkçe](de-CODE_OF_CONDUCT) · [Українська](de-CODE_OF_CONDUCT) · [Tiếng Việt](de-CODE_OF_CONDUCT) · [中文](de-CODE_OF_CONDUCT)
-
----
 
 # Verhaltenskodex
 
@@ -62,7 +59,7 @@ Beispiele für inakzeptables Verhalten:
 ## Durchsetzung
 
 Fälle von missbräuchlichem, belästigendem oder anderweitig inakzeptablem Verhalten können dem
-Betreuer unter **vd.priv8@pm.me** gemeldet werden. Alle Beschwerden werden umgehend und fair geprüft
+Betreuer gemeldet werden (siehe [SECURITY.md](de-SECURITY) für den Kontakt). Alle Beschwerden werden umgehend und fair geprüft
 und untersucht. Der Betreuer ist verpflichtet, die Privatsphäre und Sicherheit der meldenden Person
 jedes Vorfalls zu respektieren.
 

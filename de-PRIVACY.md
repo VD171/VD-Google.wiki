@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](de-PRIVACY) · [العربية](de-PRIVACY) · [Čeština](de-PRIVACY) · Deutsch · [Español](de-PRIVACY) · [فارسی](de-PRIVACY) · [Français](de-PRIVACY) · [हिन्दी](de-PRIVACY) · [Bahasa Indonesia](de-PRIVACY) · [Italiano](de-PRIVACY) · [日本語](de-PRIVACY) · [한국어](de-PRIVACY) · [Nederlands](de-PRIVACY) · [Polski](de-PRIVACY) · [Português](de-PRIVACY) · [Русский](de-PRIVACY) · [Svenska](de-PRIVACY) · [ไทย](de-PRIVACY) · [Türkçe](de-PRIVACY) · [Українська](de-PRIVACY) · [Tiếng Việt](de-PRIVACY) · [中文](de-PRIVACY)
-
----
 
 # Privatsphäre
 

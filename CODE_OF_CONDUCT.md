@@ -28,9 +28,6 @@
   ======================================================================
 -->
 
-> **Languages:** English · [العربية](CODE_OF_CONDUCT) · [Čeština](CODE_OF_CONDUCT) · [Deutsch](CODE_OF_CONDUCT) · [Español](CODE_OF_CONDUCT) · [فارسی](CODE_OF_CONDUCT) · [Français](CODE_OF_CONDUCT) · [हिन्दी](CODE_OF_CONDUCT) · [Bahasa Indonesia](CODE_OF_CONDUCT) · [Italiano](CODE_OF_CONDUCT) · [日本語](CODE_OF_CONDUCT) · [한국어](CODE_OF_CONDUCT) · [Nederlands](CODE_OF_CONDUCT) · [Polski](CODE_OF_CONDUCT) · [Português](CODE_OF_CONDUCT) · [Русский](CODE_OF_CONDUCT) · [Svenska](CODE_OF_CONDUCT) · [ไทย](CODE_OF_CONDUCT) · [Türkçe](CODE_OF_CONDUCT) · [Українська](CODE_OF_CONDUCT) · [Tiếng Việt](CODE_OF_CONDUCT) · [中文](CODE_OF_CONDUCT)
-
----
 
 # Code of conduct
 
@@ -62,7 +59,7 @@ Examples of unacceptable behaviour:
 ## Enforcement
 
 Instances of abusive, harassing or otherwise unacceptable behaviour may be reported to
-the maintainer at **vd.priv8@pm.me**. All complaints will be reviewed and investigated
+the maintainer (see [SECURITY.md](SECURITY) for contact). All complaints will be reviewed and investigated
 promptly and fairly. The maintainer is obligated to respect the privacy and security of
 the reporter of any incident.
 

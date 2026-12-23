@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](hi-CODE_OF_CONDUCT) · [العربية](hi-CODE_OF_CONDUCT) · [Čeština](hi-CODE_OF_CONDUCT) · [Deutsch](hi-CODE_OF_CONDUCT) · [Español](hi-CODE_OF_CONDUCT) · [فارسی](hi-CODE_OF_CONDUCT) · [Français](hi-CODE_OF_CONDUCT) · हिन्दी · [Bahasa Indonesia](hi-CODE_OF_CONDUCT) · [Italiano](hi-CODE_OF_CONDUCT) · [日本語](hi-CODE_OF_CONDUCT) · [한국어](hi-CODE_OF_CONDUCT) · [Nederlands](hi-CODE_OF_CONDUCT) · [Polski](hi-CODE_OF_CONDUCT) · [Português](hi-CODE_OF_CONDUCT) · [Русский](hi-CODE_OF_CONDUCT) · [Svenska](hi-CODE_OF_CONDUCT) · [ไทย](hi-CODE_OF_CONDUCT) · [Türkçe](hi-CODE_OF_CONDUCT) · [Українська](hi-CODE_OF_CONDUCT) · [Tiếng Việt](hi-CODE_OF_CONDUCT) · [中文](hi-CODE_OF_CONDUCT)
-
----
 
 # आचार संहिता
 
@@ -55,7 +52,7 @@
 
 ## प्रवर्तन
 
-अपमानजनक, उत्पीड़नकारी या अन्यथा अस्वीकार्य व्यवहार की घटनाओं की रिपोर्ट अनुरक्षक को **vd.priv8@pm.me** पर की जा सकती है। सभी शिकायतों की समीक्षा और जाँच तुरंत और निष्पक्ष रूप से की जाएगी। अनुरक्षक किसी भी घटना की रिपोर्ट करने वाले की निजता और सुरक्षा का सम्मान करने के लिए बाध्य है।
+अपमानजनक, उत्पीड़नकारी या अन्यथा अस्वीकार्य व्यवहार की घटनाओं की रिपोर्ट अनुरक्षक को (संपर्क के लिए [SECURITY.md](hi-SECURITY) देखें) की जा सकती है। सभी शिकायतों की समीक्षा और जाँच तुरंत और निष्पक्ष रूप से की जाएगी। अनुरक्षक किसी भी घटना की रिपोर्ट करने वाले की निजता और सुरक्षा का सम्मान करने के लिए बाध्य है।
 
 ## श्रेय
 

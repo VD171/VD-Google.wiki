@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](pt-CODE_OF_CONDUCT) · [العربية](pt-CODE_OF_CONDUCT) · [Čeština](pt-CODE_OF_CONDUCT) · [Deutsch](pt-CODE_OF_CONDUCT) · [Español](pt-CODE_OF_CONDUCT) · [فارسی](pt-CODE_OF_CONDUCT) · [Français](pt-CODE_OF_CONDUCT) · [हिन्दी](pt-CODE_OF_CONDUCT) · [Bahasa Indonesia](pt-CODE_OF_CONDUCT) · [Italiano](pt-CODE_OF_CONDUCT) · [日本語](pt-CODE_OF_CONDUCT) · [한국어](pt-CODE_OF_CONDUCT) · [Nederlands](pt-CODE_OF_CONDUCT) · [Polski](pt-CODE_OF_CONDUCT) · Português · [Русский](pt-CODE_OF_CONDUCT) · [Svenska](pt-CODE_OF_CONDUCT) · [ไทย](pt-CODE_OF_CONDUCT) · [Türkçe](pt-CODE_OF_CONDUCT) · [Українська](pt-CODE_OF_CONDUCT) · [Tiếng Việt](pt-CODE_OF_CONDUCT) · [中文](pt-CODE_OF_CONDUCT)
-
----
 
 # Código de conduta
 
@@ -62,7 +59,7 @@ Exemplos de comportamento inaceitável:
 ## Aplicação
 
 Casos de comportamento abusivo, de assédio ou de outra forma inaceitável podem ser
-relatados ao mantenedor pelo endereço **vd.priv8@pm.me**. Todas as reclamações serão
+relatados ao mantenedor (consulte o [SECURITY.md](pt-SECURITY) para contato). Todas as reclamações serão
 analisadas e investigadas de forma rápida e justa. O mantenedor tem a obrigação de
 respeitar a privacidade e a segurança de quem relatar qualquer incidente.
 

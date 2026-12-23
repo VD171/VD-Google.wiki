@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** English · [العربية](AI-AGENTS) · [Čeština](AI-AGENTS) · [Deutsch](AI-AGENTS) · [Español](AI-AGENTS) · [فارسی](AI-AGENTS) · [Français](AI-AGENTS) · [हिन्दी](AI-AGENTS) · [Bahasa Indonesia](AI-AGENTS) · [Italiano](AI-AGENTS) · [日本語](AI-AGENTS) · [한국어](AI-AGENTS) · [Nederlands](AI-AGENTS) · [Polski](AI-AGENTS) · [Português](AI-AGENTS) · [Русский](AI-AGENTS) · [Svenska](AI-AGENTS) · [ไทย](AI-AGENTS) · [Türkçe](AI-AGENTS) · [Українська](AI-AGENTS) · [Tiếng Việt](AI-AGENTS) · [中文](AI-AGENTS)
-
----
 
 # AI agents
 
@@ -50,12 +47,12 @@ They are the same schema, because the app and the WebUI are kept identical. Noth
 
 The export is one JSON object with these top-level keys:
 
-- `app`, `surface`, `schemaVersion`, `version`, `exportedAt`, `timezone` - what produced the report, from which surface (app or WebUI), the schema version, and when, in the device's labelled timezone.
-- `rcsConnected`, `walletAttested`, `paymentAllowlisted` - the headline verdicts as a plain true or false, or null when the device gives no answer, so an agent reads the answer without deriving it from the detail below.
-- `device` - manufacturer, model, Android release and SDK level.
-- `rcs` - availability, state, configuration version, capable contacts, carrier entitlement, presence (UCE) and the related timestamps.
-- `wallet` - which payment app is installed (Google Wallet and Google Pay), payment attestation, the payment allowlist summary (how many apps that asked Google for a payment verdict on this device were allowed), NFC hardware, the tap-to-pay state, screen-lock acceptance and whether a card was ever added.
-- `diagnostics` - a self-check section, built for bug reports.
+- `app`, `surface`, `schemaVersion`, `version`, `exportedAt`, `timezone`: what produced the report, from which surface (app or WebUI), the schema version, and when, in the device's labelled timezone.
+- `rcsConnected`, `walletAttested`, `paymentAllowlisted`: the headline verdicts as a plain true or false, or null when the device gives no answer, so an agent reads the answer without deriving it from the detail below.
+- `device`: manufacturer, model, Android release and SDK level.
+- `rcs`: availability, state, configuration version, capable contacts, carrier entitlement, presence (UCE) and the related timestamps.
+- `wallet`: which payment app is installed (Google Wallet and Google Pay), payment attestation, the payment allowlist summary (how many apps that asked Google for a payment verdict on this device were allowed), NFC hardware, the tap-to-pay state, screen-lock acceptance and whether a card was ever added.
+- `diagnostics`: a self-check section, built for bug reports.
 
 The export carries **no personal data**: no phone number, no credential, no message content, no contact name. Every value is the honest reading, a real negative stays negative, a stale cache is labelled cached, a missing value is Unknown.
 

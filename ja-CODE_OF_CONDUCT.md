@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ja-CODE_OF_CONDUCT) · [العربية](ja-CODE_OF_CONDUCT) · [Čeština](ja-CODE_OF_CONDUCT) · [Deutsch](ja-CODE_OF_CONDUCT) · [Español](ja-CODE_OF_CONDUCT) · [فارسی](ja-CODE_OF_CONDUCT) · [Français](ja-CODE_OF_CONDUCT) · [हिन्दी](ja-CODE_OF_CONDUCT) · [Bahasa Indonesia](ja-CODE_OF_CONDUCT) · [Italiano](ja-CODE_OF_CONDUCT) · 日本語 · [한국어](ja-CODE_OF_CONDUCT) · [Nederlands](ja-CODE_OF_CONDUCT) · [Polski](ja-CODE_OF_CONDUCT) · [Português](ja-CODE_OF_CONDUCT) · [Русский](ja-CODE_OF_CONDUCT) · [Svenska](ja-CODE_OF_CONDUCT) · [ไทย](ja-CODE_OF_CONDUCT) · [Türkçe](ja-CODE_OF_CONDUCT) · [Українська](ja-CODE_OF_CONDUCT) · [Tiếng Việt](ja-CODE_OF_CONDUCT) · [中文](ja-CODE_OF_CONDUCT)
-
----
 
 # 行動規範
 
@@ -59,7 +56,7 @@
 ## 執行
 
 虐待的、ハラスメント的、またはその他容認できない振る舞いの事例は、メンテナー
-（**vd.priv8@pm.me**）に報告できます。すべての苦情は迅速かつ公正に審査・調査されます。
+（連絡先は [SECURITY.md](ja-SECURITY) を参照）に報告できます。すべての苦情は迅速かつ公正に審査・調査されます。
 メンテナーは、いかなる事案についても報告者のプライバシーとセキュリティを尊重する義務を
 負います。
 

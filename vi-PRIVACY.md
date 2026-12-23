@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](vi-PRIVACY) · [العربية](vi-PRIVACY) · [Čeština](vi-PRIVACY) · [Deutsch](vi-PRIVACY) · [Español](vi-PRIVACY) · [فارسی](vi-PRIVACY) · [Français](vi-PRIVACY) · [हिन्दी](vi-PRIVACY) · [Bahasa Indonesia](vi-PRIVACY) · [Italiano](vi-PRIVACY) · [日本語](vi-PRIVACY) · [한국어](vi-PRIVACY) · [Nederlands](vi-PRIVACY) · [Polski](vi-PRIVACY) · [Português](vi-PRIVACY) · [Русский](vi-PRIVACY) · [Svenska](vi-PRIVACY) · [ไทย](vi-PRIVACY) · [Türkçe](vi-PRIVACY) · [Українська](vi-PRIVACY) · Tiếng Việt · [中文](vi-PRIVACY)
-
----
 
 # Quyền riêng tư
 

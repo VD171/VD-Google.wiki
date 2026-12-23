@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](id-PRIVACY) · [العربية](id-PRIVACY) · [Čeština](id-PRIVACY) · [Deutsch](id-PRIVACY) · [Español](id-PRIVACY) · [فارسی](id-PRIVACY) · [Français](id-PRIVACY) · [हिन्दी](id-PRIVACY) · Bahasa Indonesia · [Italiano](id-PRIVACY) · [日本語](id-PRIVACY) · [한국어](id-PRIVACY) · [Nederlands](id-PRIVACY) · [Polski](id-PRIVACY) · [Português](id-PRIVACY) · [Русский](id-PRIVACY) · [Svenska](id-PRIVACY) · [ไทย](id-PRIVACY) · [Türkçe](id-PRIVACY) · [Українська](id-PRIVACY) · [Tiếng Việt](id-PRIVACY) · [中文](id-PRIVACY)
-
----
 
 # Privasi
 

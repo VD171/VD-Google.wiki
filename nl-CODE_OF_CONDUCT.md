@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](nl-CODE_OF_CONDUCT) · [العربية](nl-CODE_OF_CONDUCT) · [Čeština](nl-CODE_OF_CONDUCT) · [Deutsch](nl-CODE_OF_CONDUCT) · [Español](nl-CODE_OF_CONDUCT) · [فارسی](nl-CODE_OF_CONDUCT) · [Français](nl-CODE_OF_CONDUCT) · [हिन्दी](nl-CODE_OF_CONDUCT) · [Bahasa Indonesia](nl-CODE_OF_CONDUCT) · [Italiano](nl-CODE_OF_CONDUCT) · [日本語](nl-CODE_OF_CONDUCT) · [한국어](nl-CODE_OF_CONDUCT) · Nederlands · [Polski](nl-CODE_OF_CONDUCT) · [Português](nl-CODE_OF_CONDUCT) · [Русский](nl-CODE_OF_CONDUCT) · [Svenska](nl-CODE_OF_CONDUCT) · [ไทย](nl-CODE_OF_CONDUCT) · [Türkçe](nl-CODE_OF_CONDUCT) · [Українська](nl-CODE_OF_CONDUCT) · [Tiếng Việt](nl-CODE_OF_CONDUCT) · [中文](nl-CODE_OF_CONDUCT)
-
----
 
 # Gedragscode
 
@@ -61,7 +58,7 @@ Voorbeelden van onaanvaardbaar gedrag:
 ## Handhaving
 
 Gevallen van beledigend, intimiderend of anderszins onaanvaardbaar gedrag kunnen worden
-gemeld bij de beheerder op **vd.priv8@pm.me**. Alle klachten worden snel en eerlijk bekeken
+gemeld bij de beheerder (zie [SECURITY.md](nl-SECURITY) voor contact). Alle klachten worden snel en eerlijk bekeken
 en onderzocht. De beheerder is verplicht de privacy en veiligheid van de melder van een
 incident te respecteren.
 

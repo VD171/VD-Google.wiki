@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](sv-AI-AGENTS) · [العربية](sv-AI-AGENTS) · [Čeština](sv-AI-AGENTS) · [Deutsch](sv-AI-AGENTS) · [Español](sv-AI-AGENTS) · [فارسی](sv-AI-AGENTS) · [Français](sv-AI-AGENTS) · [हिन्दी](sv-AI-AGENTS) · [Bahasa Indonesia](sv-AI-AGENTS) · [Italiano](sv-AI-AGENTS) · [日本語](sv-AI-AGENTS) · [한국어](sv-AI-AGENTS) · [Nederlands](sv-AI-AGENTS) · [Polski](sv-AI-AGENTS) · [Português](sv-AI-AGENTS) · [Русский](sv-AI-AGENTS) · Svenska · [ไทย](sv-AI-AGENTS) · [Türkçe](sv-AI-AGENTS) · [Українська](sv-AI-AGENTS) · [Tiếng Việt](sv-AI-AGENTS) · [中文](sv-AI-AGENTS)
-
----
 
 # AI-agenter
 
@@ -50,12 +47,12 @@ Båda har samma schema, eftersom appen och WebUI hålls identiska. Inget skickas
 
 Exporten är ett enda JSON-objekt med dessa nycklar på översta nivån:
 
-- `app`, `surface`, `schemaVersion`, `version`, `exportedAt`, `timezone` - vad som skapade rapporten, från vilken yta (app eller WebUI), schemaversionen och när, i enhetens märkta tidszon.
-- `rcsConnected`, `walletAttested`, `paymentAllowlisted` - de huvudsakliga utslagen som ett enkelt true eller false, eller null när enheten inte ger något svar, så att en agent läser svaret utan att härleda det från detaljerna nedan.
-- `device` - tillverkare, modell, Android-version och SDK-nivå.
-- `rcs` - tillgänglighet, tillstånd, konfigurationsversion, kompatibla kontakter, operatörsbehörighet, närvaro (UCE) och de relaterade tidsstämplarna.
-- `wallet` - vilken betalapp som är installerad (Google Wallet och Google Pay), betalningsattestering, sammanfattningen av betalningstillåtelselistan (hur många appar som bad Google om ett betalningsutslag på den här enheten som tilläts), NFC-hårdvara, tap-to-pay-tillståndet, godkännande av skärmlås och om ett kort någonsin har lagts till.
-- `diagnostics` - en självtestsektion, byggd för felrapporter.
+- `app`, `surface`, `schemaVersion`, `version`, `exportedAt`, `timezone`: vad som skapade rapporten, från vilken yta (app eller WebUI), schemaversionen och när, i enhetens märkta tidszon.
+- `rcsConnected`, `walletAttested`, `paymentAllowlisted`: de huvudsakliga utslagen som ett enkelt true eller false, eller null när enheten inte ger något svar, så att en agent läser svaret utan att härleda det från detaljerna nedan.
+- `device`: tillverkare, modell, Android-version och SDK-nivå.
+- `rcs`: tillgänglighet, tillstånd, konfigurationsversion, kompatibla kontakter, operatörsbehörighet, närvaro (UCE) och de relaterade tidsstämplarna.
+- `wallet`: vilken betalapp som är installerad (Google Wallet och Google Pay), betalningsattestering, sammanfattningen av betalningstillåtelselistan (hur många appar som bad Google om ett betalningsutslag på den här enheten som tilläts), NFC-hårdvara, tap-to-pay-tillståndet, godkännande av skärmlås och om ett kort någonsin har lagts till.
+- `diagnostics`: en självtestsektion, byggd för felrapporter.
 
 Exporten innehåller **inga personuppgifter**: inget telefonnummer, inga autentiseringsuppgifter, inget meddelandeinnehåll, inget kontaktnamn. Varje värde är den ärliga avläsningen, ett verkligt nej förblir nej, en inaktuell cache märks som cachad, ett saknat värde är Okänt.
 

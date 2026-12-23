@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](tr-AI-AGENTS) · [العربية](tr-AI-AGENTS) · [Čeština](tr-AI-AGENTS) · [Deutsch](tr-AI-AGENTS) · [Español](tr-AI-AGENTS) · [فارسی](tr-AI-AGENTS) · [Français](tr-AI-AGENTS) · [हिन्दी](tr-AI-AGENTS) · [Bahasa Indonesia](tr-AI-AGENTS) · [Italiano](tr-AI-AGENTS) · [日本語](tr-AI-AGENTS) · [한국어](tr-AI-AGENTS) · [Nederlands](tr-AI-AGENTS) · [Polski](tr-AI-AGENTS) · [Português](tr-AI-AGENTS) · [Русский](tr-AI-AGENTS) · [Svenska](tr-AI-AGENTS) · [ไทย](tr-AI-AGENTS) · Türkçe · [Українська](tr-AI-AGENTS) · [Tiếng Việt](tr-AI-AGENTS) · [中文](tr-AI-AGENTS)
-
----
 
 # Yapay zekâ ajanları
 
@@ -50,12 +47,12 @@ Hem uygulama hem de WebUI aynı JSON dışa aktarımını üretir:
 
 Dışa aktarım, şu üst düzey anahtarlara sahip tek bir JSON nesnesidir:
 
-- `app`, `surface`, `schemaVersion`, `version`, `exportedAt`, `timezone` - raporu neyin ürettiği, hangi yüzeyden (uygulama veya WebUI), şema sürümü ve ne zaman, cihazın etiketli saat diliminde.
-- `rcsConnected`, `walletAttested`, `paymentAllowlisted` - ana kararları düz bir true veya false olarak, ya da cihaz yanıt vermediğinde null olarak verir, böylece bir ajan yanıtı aşağıdaki ayrıntılardan türetmeden okur.
-- `device` - üretici, model, Android sürümü ve SDK düzeyi.
-- `rcs` - kullanılabilirlik, durum, yapılandırma sürümü, uyumlu kişiler, operatör yetkilendirmesi, varlık (UCE) ve ilgili zaman damgaları.
-- `wallet` - hangi ödeme uygulamasının yüklü olduğu (Google Wallet ve Google Pay), ödeme beyanı, ödeme izin listesi özeti (bu cihazda Google'dan ödeme kararı isteyen uygulamalardan kaçına izin verildiği), NFC donanımı, temassız ödeme durumu, ekran kilidinin kabulü ve hiç kart eklenip eklenmediği.
-- `diagnostics` - hata raporları için hazırlanmış bir öz denetim bölümü.
+- `app`, `surface`, `schemaVersion`, `version`, `exportedAt`, `timezone`: raporu neyin ürettiği, hangi yüzeyden (uygulama veya WebUI), şema sürümü ve ne zaman, cihazın etiketli saat diliminde.
+- `rcsConnected`, `walletAttested`, `paymentAllowlisted`: ana kararları düz bir true veya false olarak, ya da cihaz yanıt vermediğinde null olarak verir, böylece bir ajan yanıtı aşağıdaki ayrıntılardan türetmeden okur.
+- `device`: üretici, model, Android sürümü ve SDK düzeyi.
+- `rcs`: kullanılabilirlik, durum, yapılandırma sürümü, uyumlu kişiler, operatör yetkilendirmesi, varlık (UCE) ve ilgili zaman damgaları.
+- `wallet`: hangi ödeme uygulamasının yüklü olduğu (Google Wallet ve Google Pay), ödeme beyanı, ödeme izin listesi özeti (bu cihazda Google'dan ödeme kararı isteyen uygulamalardan kaçına izin verildiği), NFC donanımı, temassız ödeme durumu, ekran kilidinin kabulü ve hiç kart eklenip eklenmediği.
+- `diagnostics`: hata raporları için hazırlanmış bir öz denetim bölümü.
 
 Dışa aktarım **hiçbir kişisel veri** taşımaz: telefon numarası yok, kimlik bilgisi yok, mesaj içeriği yok, kişi adı yok. Her değer dürüst okumadır, gerçek bir hayır hayır olarak kalır, eski bir önbellek önbellekli olarak etiketlenir, eksik bir değer Bilinmiyor olur.
 

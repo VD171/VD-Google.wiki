@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ja-AI-AGENTS) · [العربية](ja-AI-AGENTS) · [Čeština](ja-AI-AGENTS) · [Deutsch](ja-AI-AGENTS) · [Español](ja-AI-AGENTS) · [فارسی](ja-AI-AGENTS) · [Français](ja-AI-AGENTS) · [हिन्दी](ja-AI-AGENTS) · [Bahasa Indonesia](ja-AI-AGENTS) · [Italiano](ja-AI-AGENTS) · 日本語 · [한국어](ja-AI-AGENTS) · [Nederlands](ja-AI-AGENTS) · [Polski](ja-AI-AGENTS) · [Português](ja-AI-AGENTS) · [Русский](ja-AI-AGENTS) · [Svenska](ja-AI-AGENTS) · [ไทย](ja-AI-AGENTS) · [Türkçe](ja-AI-AGENTS) · [Українська](ja-AI-AGENTS) · [Tiếng Việt](ja-AI-AGENTS) · [中文](ja-AI-AGENTS)
-
----
 
 # AI エージェント
 
@@ -50,12 +47,12 @@ VD Google は、Google がデバイス上に残す記録を、**AI エージェ�
 
 エクスポートは、次のトップレベルキーを持つ単一の JSON オブジェクトです。
 
-- `app`、`surface`、`schemaVersion`、`version`、`exportedAt`、`timezone` - 何が、どのインターフェース (アプリまたは WebUI) から、どのスキーマバージョンで、いつレポートを生成したかを、デバイスのラベル付きタイムゾーンで示します。
-- `rcsConnected`、`walletAttested`、`paymentAllowlisted` - 主要な判定を単純な true または false として、あるいはデバイスが回答しない場合は null として示します。これにより、エージェントは下の詳細から導き出すことなく答えを読み取れます。
-- `device` - メーカー、モデル、Android のバージョン、SDK レベル。
-- `rcs` - 利用可否、状態、設定バージョン、対応する連絡先、キャリアの利用許可、プレゼンス (UCE)、および関連するタイムスタンプ。
-- `wallet` - どの決済アプリがインストールされているか (Google Wallet と Google Pay)、支払いの認証、決済の許可リストの概要 (この端末で Google に決済判定を要求したアプリのうち何件が許可されたか)、NFC ハードウェア、タップ決済の状態、画面ロックの受け入れ、カードが追加されたことがあるか。
-- `diagnostics` - バグ報告のために作られた自己診断セクション。
+- `app`、`surface`、`schemaVersion`、`version`、`exportedAt`、`timezone`: 何が、どのインターフェース (アプリまたは WebUI) から、どのスキーマバージョンで、いつレポートを生成したかを、デバイスのラベル付きタイムゾーンで示します。
+- `rcsConnected`、`walletAttested`、`paymentAllowlisted`: 主要な判定を単純な true または false として、あるいはデバイスが回答しない場合は null として示します。これにより、エージェントは下の詳細から導き出すことなく答えを読み取れます。
+- `device`: メーカー、モデル、Android のバージョン、SDK レベル。
+- `rcs`: 利用可否、状態、設定バージョン、対応する連絡先、キャリアの利用許可、プレゼンス (UCE)、および関連するタイムスタンプ。
+- `wallet`: どの決済アプリがインストールされているか (Google Wallet と Google Pay)、支払いの認証、決済の許可リストの概要 (この端末で Google に決済判定を要求したアプリのうち何件が許可されたか)、NFC ハードウェア、タップ決済の状態、画面ロックの受け入れ、カードが追加されたことがあるか。
+- `diagnostics`: バグ報告のために作られた自己診断セクション。
 
 エクスポートには**個人データは一切含まれません**。電話番号も、認証情報も、メッセージ内容も、連絡先名もありません。すべての値は正直な読み取りです。本当の「いいえ」は「いいえ」のまま、古いキャッシュはキャッシュ済みと表示され、欠落した値は「不明」になります。
 

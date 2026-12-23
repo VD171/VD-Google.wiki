@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](hi-PRIVACY) · [العربية](hi-PRIVACY) · [Čeština](hi-PRIVACY) · [Deutsch](hi-PRIVACY) · [Español](hi-PRIVACY) · [فارسی](hi-PRIVACY) · [Français](hi-PRIVACY) · हिन्दी · [Bahasa Indonesia](hi-PRIVACY) · [Italiano](hi-PRIVACY) · [日本語](hi-PRIVACY) · [한국어](hi-PRIVACY) · [Nederlands](hi-PRIVACY) · [Polski](hi-PRIVACY) · [Português](hi-PRIVACY) · [Русский](hi-PRIVACY) · [Svenska](hi-PRIVACY) · [ไทย](hi-PRIVACY) · [Türkçe](hi-PRIVACY) · [Українська](hi-PRIVACY) · [Tiếng Việt](hi-PRIVACY) · [中文](hi-PRIVACY)
-
----
 
 # निजता
 

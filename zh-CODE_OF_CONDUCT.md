@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](zh-CODE_OF_CONDUCT) · [العربية](zh-CODE_OF_CONDUCT) · [Čeština](zh-CODE_OF_CONDUCT) · [Deutsch](zh-CODE_OF_CONDUCT) · [Español](zh-CODE_OF_CONDUCT) · [فارسی](zh-CODE_OF_CONDUCT) · [Français](zh-CODE_OF_CONDUCT) · [हिन्दी](zh-CODE_OF_CONDUCT) · [Bahasa Indonesia](zh-CODE_OF_CONDUCT) · [Italiano](zh-CODE_OF_CONDUCT) · [日本語](zh-CODE_OF_CONDUCT) · [한국어](zh-CODE_OF_CONDUCT) · [Nederlands](zh-CODE_OF_CONDUCT) · [Polski](zh-CODE_OF_CONDUCT) · [Português](zh-CODE_OF_CONDUCT) · [Русский](zh-CODE_OF_CONDUCT) · [Svenska](zh-CODE_OF_CONDUCT) · [ไทย](zh-CODE_OF_CONDUCT) · [Türkçe](zh-CODE_OF_CONDUCT) · [Українська](zh-CODE_OF_CONDUCT) · [Tiếng Việt](zh-CODE_OF_CONDUCT) · 中文
-
----
 
 # 行为准则
 
@@ -57,7 +54,7 @@
 
 ## 执行
 
-辱骂、骚扰或其他不可接受行为的实例，可以报告给维护者，邮箱为 **vd.priv8@pm.me**。所有投诉都将得到
+辱骂、骚扰或其他不可接受行为的实例，可以报告给维护者（联系方式见 [SECURITY.md](zh-SECURITY)）。所有投诉都将得到
 及时、公正的审阅和调查。维护者有义务尊重任何事件举报者的隐私与安全。
 
 ## 出处

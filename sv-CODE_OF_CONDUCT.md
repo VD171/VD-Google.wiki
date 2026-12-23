@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](sv-CODE_OF_CONDUCT) · [العربية](sv-CODE_OF_CONDUCT) · [Čeština](sv-CODE_OF_CONDUCT) · [Deutsch](sv-CODE_OF_CONDUCT) · [Español](sv-CODE_OF_CONDUCT) · [فارسی](sv-CODE_OF_CONDUCT) · [Français](sv-CODE_OF_CONDUCT) · [हिन्दी](sv-CODE_OF_CONDUCT) · [Bahasa Indonesia](sv-CODE_OF_CONDUCT) · [Italiano](sv-CODE_OF_CONDUCT) · [日本語](sv-CODE_OF_CONDUCT) · [한국어](sv-CODE_OF_CONDUCT) · [Nederlands](sv-CODE_OF_CONDUCT) · [Polski](sv-CODE_OF_CONDUCT) · [Português](sv-CODE_OF_CONDUCT) · [Русский](sv-CODE_OF_CONDUCT) · Svenska · [ไทย](sv-CODE_OF_CONDUCT) · [Türkçe](sv-CODE_OF_CONDUCT) · [Українська](sv-CODE_OF_CONDUCT) · [Tiếng Việt](sv-CODE_OF_CONDUCT) · [中文](sv-CODE_OF_CONDUCT)
-
----
 
 # Uppförandekod
 
@@ -61,7 +58,7 @@ Exempel på oacceptabelt beteende:
 ## Efterlevnad
 
 Fall av kränkande, trakasserande eller på annat sätt oacceptabelt beteende kan rapporteras
-till underhållaren på **vd.priv8@pm.me**. Alla klagomål kommer att granskas och utredas
+till underhållaren (se [SECURITY.md](sv-SECURITY) för kontakt). Alla klagomål kommer att granskas och utredas
 skyndsamt och rättvist. Underhållaren är skyldig att respektera integriteten och säkerheten
 för den som rapporterar en incident.
 
